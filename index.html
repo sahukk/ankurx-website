@@ -178,6 +178,16 @@ footer{padding-block:24px 32px;color:var(--ink2);font-size:.92rem}
 .bookcard p{margin:0 0 12px;color:var(--ink2)}
 .bookcard>*{min-width:0}
 @media (max-width:560px){.bookcard{grid-template-columns:90px 1fr;gap:14px}.bookcard h3{font-size:1.2rem}}
+#new-lekh{margin-top:14px}
+.nl>span:nth-child(2){min-width:0}
+.nl{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--vermilion);border-radius:12px;padding:10px;overflow:hidden}
+.nl:hover,.nl:focus-visible{border-color:var(--vermilion)}
+.nl img{width:132px;height:74px;object-fit:cover;border-radius:8px;flex:none}
+.nl .nl-l{display:inline-block;background:var(--vermilion);color:#fff;font-weight:700;font-size:.8rem;padding:1px 10px;border-radius:999px}
+.nl .nl-t{font-weight:700;font-size:1.05rem;line-height:1.35;margin:3px 0 1px}
+.nl .nl-m{font-size:.85rem;color:var(--ink2)}
+.nl .nl-go{margin-left:auto;flex:none;font-weight:700;color:var(--vermilion);padding-right:6px}
+@media (max-width:560px){.nl img{width:96px;height:64px}.nl .nl-go{display:none}.nl .nl-t{font-size:.98rem}}
 #book-ticker{margin-top:4px}
 .ticker{display:flex;align-items:center;gap:0;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--turmeric);border-radius:10px;overflow:hidden;font-size:.95rem}
 .ticker:hover,.ticker:focus-visible{border-color:var(--turmeric)}
@@ -221,6 +231,15 @@ footer{padding-block:24px 32px;color:var(--ink2);font-size:.92rem}
 </header>
 
 <main>
+  <!--NEWLEKH-->
+  <div class="wrap" data-views="home" id="new-lekh">
+    <a class="nl" href="lekh/anokhi-2026-11-29-dolphin/">
+      <img src="lekh/anokhi-2026-11-29-dolphin/share.jpg" alt="" loading="lazy">
+      <span><span class="nl-l">🆕 नया लेख</span><span class="nl-t" style="display:block">भारतीय डॉल्फिन: अंधी है, फिर भी घड़ी कैसे देखती है?</span><span class="nl-m">अनोखी दुनिया · 29 नवंबर 2026</span></span>
+      <span class="nl-go">पढ़िए →</span>
+    </a>
+  </div>
+  <!--/NEWLEKH-->
   <!-- HOME -->
   <div id="v-home">
     <div class="wrap hero">
