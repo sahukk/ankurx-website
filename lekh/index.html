@@ -178,6 +178,17 @@ footer{padding-block:24px 32px;color:var(--ink2);font-size:.92rem}
 .bookcard p{margin:0 0 12px;color:var(--ink2)}
 .bookcard>*{min-width:0}
 @media (max-width:560px){.bookcard{grid-template-columns:90px 1fr;gap:14px}.bookcard h3{font-size:1.2rem}}
+#book-ticker{margin-top:4px}
+.ticker{display:flex;align-items:center;gap:0;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--turmeric);border-radius:10px;overflow:hidden;font-size:.95rem}
+.ticker:hover,.ticker:focus-visible{border-color:var(--turmeric)}
+.tk-label{flex:none;background:var(--turmeric);color:#16213A;font-weight:700;padding:7px 12px;white-space:nowrap}
+.tk-track{flex:1;overflow:hidden;min-width:0}
+.tk-move{display:inline-flex;white-space:nowrap;animation:tk 32s linear infinite;padding-block:7px}
+.tk-move>span{padding-right:4em}
+.ticker:hover .tk-move,.ticker:focus-visible .tk-move{animation-play-state:paused}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tk-move{animation:none}.tk-move>span+span{display:none}.tk-track{text-overflow:ellipsis}}
+#books-promo{padding-block:8px 28px}
 
 /* ---- लेख (articles) ---- */
 .lekh{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 20px 26px;margin:18px 0 28px}
@@ -303,7 +314,8 @@ footer{padding-block:24px 32px;color:var(--ink2);font-size:.92rem}
   </div>
 </header>
 <main><div class="wrap">
-<section><h2>लेख</h2><p class="sub">खबर के पीछे की समझ: इतिहास, समाज और संस्कृति पर लेख।</p><div class="llist"><a class="lcard" href="/lekh/saans-ka-vigyan/"><h3>आपकी नाक चुपके से शिफ्ट बदलती है! साँसों का विज्ञान और अध्यात्म</h3><small>24 नवंबर 2026</small><p>रास्ता एक, तो नथुने दो क्यों? नासिका चक्र, वेगस नर्व, इड़ा-पिंगला-सुषुम्ना और प्राणायाम: साँसों की कहानी, विज्ञान और अध्यात्म दोनों की नजर से। दो आसान प्रयोगों के साथ।</p></a>
+<section><h2>लेख</h2><p class="sub">खबर के पीछे की समझ: इतिहास, समाज और संस्कृति पर लेख।</p><div class="llist"><a class="lcard" href="/lekh/anokhi-2026-11-29-dolphin/"><h3>भारतीय डॉल्फिन: अंधी है, फिर भी घड़ी कैसे देखती है?</h3><small>29 नवंबर 2026</small><p>अनोखी दुनिया: गंगा की &#x27;सोंस&#x27;, दुनिया के सबसे अनोखे जीवों में एक। आँखों में लेंस नहीं, फिर भी गूँज से शिकार; सुबह 4 बजे की &#x27;घड़ी&#x27;; भागलपुर में संख्या लगभग दोगुनी; डॉल्फिन एंबुलेंस; और 2026 की नई गिनती का इंतज़ार।</p></a>
+<a class="lcard" href="/lekh/saans-ka-vigyan/"><h3>आपकी नाक चुपके से शिफ्ट बदलती है! साँसों का विज्ञान और अध्यात्म</h3><small>24 नवंबर 2026</small><p>रास्ता एक, तो नथुने दो क्यों? नासिका चक्र, वेगस नर्व, इड़ा-पिंगला-सुषुम्ना और प्राणायाम: साँसों की कहानी, विज्ञान और अध्यात्म दोनों की नजर से। दो आसान प्रयोगों के साथ।</p></a>
 <a class="lcard" href="/lekh/avsar-shuruaat/"><h3>मौका दरवाज़ा नहीं खटखटाता, बस तारीख़ निकल जाती है</h3><small>23 नवंबर 2026</small><p>अवसर: नौकरी, छात्रवृत्ति, प्रतियोगिता और फ़ेलोशिप, हमेशा आधिकारिक लिंक के साथ। ठगी से बचने के 7 नियम और आज ही करने लायक 5 तैयारियाँ।</p></a>
 <a class="lcard" href="/lekh/vaibhav-suryavanshi/"><h3>वैभव सूर्यवंशी: ताजपुर से TIME की सूची तक, 15 साल का &#x27;बॉस बेबी&#x27;</h3><small>22 नवंबर 2026</small><p>प्रतिभा परिचय: समस्तीपुर के 15 साल के क्रिकेटर की कहानी: 12 की उम्र में रणजी, IPL 2026 में 776 रन, भारत के सबसे युवा पुरुष अंतरराष्ट्रीय खिलाड़ी, और अब TIME100 Next India में नाम।</p></a>
 <a class="lcard" href="/lekh/anokhi-2026-11-22-voyager/"><h3>वॉयजर-1: एक &#x27;प्रकाश-दिन&#x27; दूर, 49 साल पुरानी मशीन जो आज भी घर पर चिट्ठी भेजती है</h3><small>22 नवंबर 2026</small><p>अनोखी दुनिया: 1977 में छोड़ा गया वॉयजर-1 अब इतना दूर है कि रोशनी को भी एक दिन लगता है। इसकी शुरुआत, खोजें, सोने का रिकॉर्ड (हिंदी अभिवादन के साथ), 70 KB का कंप्यूटर, विवाद, और सवाल: क्या यह कल बदलेगा?</p></a>
