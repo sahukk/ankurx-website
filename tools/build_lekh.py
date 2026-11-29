@@ -238,7 +238,7 @@ def main():
         out = page(head, sprite, header, footer, title, summary, url, body)
         img = os.path.join(d, "share.jpg")
         if os.path.exists(img):
-            og = (f'<meta property="og:image" content="{url}share.jpg">\n<meta property="og:image:width" content="1200">\n'
+            og = (f'<meta property="og:image" content="{url}share.jpg?v={int(os.path.getmtime(img))}">\n<meta property="og:image:width" content="1200">\n'
                   f'<meta property="og:image:height" content="630">\n<meta property="og:type" content="article">\n'
                   '<meta name="twitter:card" content="summary_large_image">\n')
             out = out.replace('<meta name="theme-color"', og + '<meta name="theme-color"', 1)
