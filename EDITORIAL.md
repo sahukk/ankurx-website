@@ -5,7 +5,7 @@ Editor and grievance officer: K. K. Sahu (sahukk@gmail.com).
 Philosophy: a news channel for North Bihar's youth that helps them think in a wise and intelligent way; it brings out hidden talent and grows understanding.
 
 ## Coverage
-- Region first: Tirhut and Darbhanga divisions — Muzaffarpur, Darbhanga, Madhubani, Samastipur, Vaishali, Sitamarhi, Sheohar, East Champaran, West Champaran. Bihar-wide items only when they matter to youth here.
+- Region first: North Bihar (do not call the area "Tirhut") — districts: Muzaffarpur, Darbhanga, Madhubani, Samastipur, Vaishali, Sitamarhi, Sheohar, East Champaran, West Champaran. Bihar-wide items only when they matter to youth here.
 - Topics (`cat`): `job` = नौकरी-शिक्षा (recruitment, exams, results, admissions, scholarships, universities LNMU/BRABU), `gen` = आम खबर (civic, health, transport, weather, administration), `new` = नई पहल (innovation, science, technology, startups, infrastructure for the future), `talent` = प्रतिभा (achievements of young people of the region).
 - 5–8 items per bulletin. At least 2 `job` items when real ones exist. Mix districts.
 
@@ -51,7 +51,7 @@ Validate and publish with `python3 tools/publish.py push "Bulletin <id>"` (rebui
 ## Avsar (opportunities board) — catchment rules
 Agreed with the editor 2026-11-23. Same region-first approach as the news: start small, expand in phases.
 
-**Phase 1 (now): Tirhut and Darbhanga divisions** — Muzaffarpur, Vaishali, Sitamarhi, Sheohar, East Champaran, West Champaran, Darbhanga, Madhubani, Samastipur.
+**Phase 1 (now): North Bihar** (districts) — Muzaffarpur, Vaishali, Sitamarhi, Sheohar, East Champaran, West Champaran, Darbhanga, Madhubani, Samastipur.
 **Phase 2 (later):** Kosi (Saharsa, Supaul, Madhepura), Purnia (Purnia, Araria, Kishanganj, Katihar), Begusarai, Khagaria.
 **Phase 3 (later):** Saran division (Saran, Siwan, Gopalganj).
 Move to the next phase only when the editor decides (weekly routine running smoothly, readers asking from those districts). Record the date here.
