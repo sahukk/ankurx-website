@@ -41,6 +41,10 @@ EXTRA_CSS = """
 .lekh{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 20px 26px;margin:18px 0 28px}
 .lekh .ltitle{font-family:var(--display);font-size:clamp(1.6rem,4.6vw,2.3rem);line-height:1.25;margin:.2em 0 .3em;color:var(--ink)}
 .lekh .byline{color:var(--ink2);margin:0 0 1em;font-size:.95rem}
+.lekh .author{display:flex;align-items:center;gap:12px;margin:.2em 0 1em}
+.lekh .author img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--turmeric);flex:none}
+.lekh .author b{display:block;font-size:1.02rem;color:var(--ink)}
+.lekh .author span{display:block;font-size:.9rem;color:var(--ink2)}
 .lekh .lede{font-size:1.12rem;font-weight:500;border-left:4px solid var(--turmeric);padding:.2em 0 .2em .8em}
 .lekh h2{font-family:var(--display);font-size:1.45rem;margin:1.5em 0 .4em;color:var(--leaf)}
 .lekh p,.lekh li{font-size:1.06rem;line-height:1.85}
@@ -221,6 +225,10 @@ def main():
         body = open(os.path.join(d, "article_body.html"), encoding="utf-8").read()
         bar = share_bar(slug, title, url)
         body = re.sub(r'(<p class="byline">.*?</p>)', lambda m: m.group(1) + "\n  " + bar, body, count=1, flags=re.S)
+        body = re.sub(r'<p class="byline">के\. के\. साहु · ([^<]*)</p>',
+                      lambda m: ('<div class="author"><img src="/img/kk_author.jpg" alt="डॉ. के.के. साहु" width="56" height="56">'
+                                 f'<div><b>डॉ. के.के. साहु</b><span>संपादक, AnkurX · {m.group(1)}</span></div></div>'),
+                      body, count=1)
         end_bar = '<p class="note" style="margin-top:1.6em">लेख अच्छा लगा? पसंद करें और दोस्तों से शेयर करें:</p>' + bar
         if "<h2>स्रोत</h2>" in body:
             body = body.replace("<h2>स्रोत</h2>", end_bar + "\n  <h2>स्रोत</h2>", 1)
