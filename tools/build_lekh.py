@@ -10,6 +10,8 @@ import os, re, html
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARTICLES = [  # slug, title, date (display), one-line summary
+    ("anokhi-2026-11-29-dolphin", "भारतीय डॉल्फिन: अंधी है, फिर भी घड़ी कैसे देखती है?", "29 नवंबर 2026",
+     "अनोखी दुनिया: गंगा की 'सोंस', दुनिया के सबसे अनोखे जीवों में एक। आँखों में लेंस नहीं, फिर भी गूँज से शिकार; सुबह 4 बजे की 'घड़ी'; भागलपुर में संख्या लगभग दोगुनी; डॉल्फिन एंबुलेंस; और 2026 की नई गिनती का इंतज़ार।"),
     ("saans-ka-vigyan", "आपकी नाक चुपके से शिफ्ट बदलती है! साँसों का विज्ञान और अध्यात्म", "24 नवंबर 2026",
      "रास्ता एक, तो नथुने दो क्यों? नासिका चक्र, वेगस नर्व, इड़ा-पिंगला-सुषुम्ना और प्राणायाम: साँसों की कहानी, विज्ञान और अध्यात्म दोनों की नजर से। दो आसान प्रयोगों के साथ।"),
     ("avsar-shuruaat", "मौका दरवाज़ा नहीं खटखटाता, बस तारीख़ निकल जाती है", "23 नवंबर 2026", "अवसर: नौकरी, छात्रवृत्ति, प्रतियोगिता और फ़ेलोशिप, हमेशा आधिकारिक लिंक के साथ। ठगी से बचने के 7 नियम और आज ही करने लायक 5 तैयारियाँ।"),
@@ -30,7 +32,7 @@ ARTICLES = [  # slug, title, date (display), one-line summary
 ]
 
 PRATIBHA = {"dr-s-siddharth", "vaibhav-suryavanshi"}  # slugs shown on /pratibha/
-ANOKHI = {"anokhi-2026-11-22-voyager"}  # weekly "Anokhi Duniya" articles (one per week, slugs like anokhi-2026-11-22-<topic>), shown on /anokhi/
+ANOKHI = {"anokhi-2026-11-22-voyager", "anokhi-2026-11-29-dolphin"}  # weekly "Anokhi Duniya" articles (one per week, slugs like anokhi-2026-11-22-<topic>), shown on /anokhi/
 
 EXTRA_CSS = """
 /* ---- लेख (articles) ---- */
