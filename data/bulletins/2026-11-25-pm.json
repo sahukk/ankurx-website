@@ -2,7 +2,7 @@
  "id": "2026-11-25-pm",
  "date": "2026-11-25",
  "slot": "pm",
- "unreviewed": true,
+ "unreviewed": false,
  "items": [
   {
    "cat": "job",

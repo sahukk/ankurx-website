@@ -2,7 +2,7 @@
  "id": "2026-11-21-pm",
  "date": "2026-11-21",
  "slot": "pm",
- "unreviewed": true,
+ "unreviewed": false,
  "items": [
   {
    "cat": "job",
@@ -14,19 +14,11 @@
   },
   {
    "cat": "job",
-   "head": "सीतामढ़ी में 24 नवंबर को रोजगार मेला, 20 कंपनियां 3500 पदों पर चयन करेंगी",
-   "body": "सीतामढ़ी में 24 नवंबर को रोजगार मेला लगेगा। खबर के अनुसार इसमें 20 कंपनियां भाग लेंगी और 3500 पदों पर चयन होगा। रजिस्ट्रेशन की जानकारी के लिए जिला प्रशासन की सूचना देखें।",
-   "source": "न्यूज18 हिंदी, 21 नवंबर",
+   "head": "सीतामढ़ी और शिवहर में रोजगार मेले: 23 नवंबर को तरियानी, 24 नवंबर को सीतामढ़ी",
+   "body": "शिवहर जिले के तरियानी में 23 नवंबर को श्रम भवन में रोजगार मेला होगा, जिसमें 20 कंपनियां दो हजार से अधिक पदों पर चयन करेंगी। अगले दिन 24 नवंबर को सीतामढ़ी में रोजगार मेला लगेगा, जहां 20 कंपनियां 3500 पदों पर चयन करेंगी। रजिस्ट्रेशन की जानकारी के लिए अपने जिला प्रशासन की सूचना देखें।",
+   "source": "न्यूज18 हिंदी / दैनिक भास्कर, 21 नवंबर",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeHhTb2E5Rk1IaldQYjk2cTBzSHJ4aHpYcGZ1SS15anFHalNwcU9xdjM2aTR6V0IzNGg1bFJkUU1UR1ZaaDQ1MEJ1cmczSnd1SmdYWDZxU2FsZW9UbjFkZUxFV25zNkp6TGxDYzFDbzJCSktFb1RWclNfZ3ZHRU9ZbkFYWDFHYVE5eXUzTU5aRXR0ZUxCbk1NWkdIQTNQM2w1eHZTcmoycmxlVmY0Q09EVXVZZTZiX2ZmZWU3azlVR3pyYk0yd2JHeHpoUTZvNEg3WWRoOTdpalLSAdgBQVVfeXFMTnh4U29hOUZNSGpXUGI5NnEwc0hyeGh6WHBmdUkteWpxR2pTcHFPcXYzNmk0eldCMzRoNWxSZFFNVEdWWmg0NTBCdXJnM0p3dUpnWFg2cVNhbGVvVG4xZGVMRVduczZKekxsQ2MxQ28yQkpLRW9UVnJTX2d2R0VPWW5BWFgxR2FROXl1M01OWkV0dGVMQm5NTVpHSEEzUDNsNXh2U3JqMnJsZVZmNENPRFV1WWU2Yl9mZmVlN2s5VUd6cmJNMndiR3h6aFE2bzRIN1lkaDk3aWpS?oc=5",
    "district": "सीतामढ़ी"
-  },
-  {
-   "cat": "job",
-   "head": "शिवहर के तरियानी में 23 नवंबर को रोजगार मेला, दो हजार से अधिक पद",
-   "body": "शिवहर जिले के तरियानी में 23 नवंबर को रोजगार मेला होगा। यह श्रम भवन में आयोजित किया जाएगा, जिसमें 20 कंपनियां दो हजार से अधिक पदों पर चयन करेंगी।",
-   "source": "दैनिक भास्कर, 21 नवंबर",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaWF5TWFHNnlBY0tKMzRPZW5UQXJ3M2wwNG03OHRBZC0zUzdsWXdKUHJQSmxERkZEMjNjV0dZaE51cFNBclVMWUlrS0l6MU9uYWRHTWg1cUUzX082ODBMeG9nejFoVlFpdkFMVkI0UUQxSzZ3WXc5bm1RajVjeFJqOG80M1dybXI5T0FPX1ZRWExvZnU2cEg2bHBmLUhINWlab2N0c0VmbGswSEhWY3Y5dkRpV2ZKejdiY05NaTBYLU5halFqUkFCM1o4OTdTMWFlam9fN21UT1_SAdgBQVVfeXFMUGlheU1hRzZ5QWNLSjM0T2VuVEFydzNsMDRtNzh0QWQtM1M3bFl3SlByUEpsREZGRDIzY1dHWWhOdXBTQXJVTFlJa0tJejFPbmFkR01oNXFFM19PNjgwTHhvZ3oxaFZRaXZBTFZCNFFEMUs2d1l3OW5tUWo1Y3hSajhvNDNXcm1yOU9BT19WUVhMb2Z1NnBINmxwZi1ISDVpWm9jdHNFZmxrMEhIVmN2OXZEaVdmSno3YmNOTWkwWC1OYWpRalJBQjNaODk3UzFhZWpvXzdtVE9f?oc=5",
-   "district": "शिवहर"
   },
   {
    "cat": "job",
