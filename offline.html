@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>इंटरनेट नहीं है | AnkurX</title>
+<meta name="theme-color" content="#1E7F47">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="/manifest.webmanifest">
+<style>
+body{margin:0;background:#F4F6EF;color:#16213A;font-family:"Mukta","Noto Sans Devanagari",system-ui,sans-serif;line-height:1.6;font-size:18px}
+.w{max-width:640px;margin:0 auto;padding:28px 18px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:26px}
+.logo b{color:#2F6BFF}
+h1{font-size:1.5rem;margin:22px 0 6px}
+p{margin:.4em 0}
+.btn{display:inline-block;margin:14px 0;background:#1E7F47;color:#fff;border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
+ul{list-style:none;padding:0;margin:10px 0}
+li a{display:block;background:#fff;border:1px solid #D9DED0;border-left:5px solid #C2381F;border-radius:10px;padding:10px 14px;margin:8px 0;color:#16213A;text-decoration:none;font-weight:600}
+.m{color:#4A5468;font-size:.95rem}
+@media (prefers-color-scheme:dark){body{background:#0F1512;color:#EEF2EA}li a{background:#161E1A;border-color:#2A352F;color:#EEF2EA}.m{color:#AEB8AC}}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="logo"><img src="/app/icon-192.png" width="40" height="40" alt="">Ankur<b>X</b></div>
+  <h1>अभी इंटरनेट नहीं है</h1>
+  <p class="m">कोई बात नहीं। नेटवर्क आते ही नई खबरें अपने-आप दिखेंगी।</p>
+  <button class="btn" onclick="location.reload()">फिर से कोशिश करें</button>
+  <div id="saved" hidden>
+    <p><b>ये पन्ने आपके फ़ोन में सहेजे हुए हैं, इन्हें बिना इंटरनेट पढ़ सकते हैं:</b></p>
+    <ul id="list"></ul>
+  </div>
+</div>
+<script>
+(async () => {
+  if (!("caches" in window)) return;
+  const items = [];
+  for (const name of await caches.keys()) {
+    if (!name.startsWith("ankurx-pages-")) continue;
+    const c = await caches.open(name);
+    for (const req of await c.keys()) {
+      const u = new URL(req.url);
+      if (u.pathname === "/offline.html" || /\.(png|jpe?g|webmanifest|json)$/.test(u.pathname)) continue;
+      let title = u.pathname === "/" ? "AnkurX: मुख्य पन्ना और बुलेटिन" : u.pathname;
+      try {
+        const t = await (await c.match(req)).text();
+        const m = t.match(/<title>([^<]*)<\/title>/);
+        if (m) title = m[1].replace(/\s*\|\s*AnkurX\s*$/, "").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+      } catch (e) {}
+      items.push({ href: u.pathname, title });
+    }
+  }
+  if (!items.length) return;
+  const ul = document.getElementById("list");
+  for (const it of items) {
+    const li = document.createElement("li"), a = document.createElement("a");
+    a.href = it.href; a.textContent = it.title; li.appendChild(a); ul.appendChild(li);
+  }
+  document.getElementById("saved").hidden = false;
+})();
+</script>
+</body>
+</html>

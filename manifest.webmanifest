@@ -1,0 +1,25 @@
+{
+  "name": "AnkurX: खबर भी, समझ भी",
+  "short_name": "AnkurX",
+  "description": "उत्तर बिहार के युवाओं का समाचार मंच: रोज़ सुबह-शाम जाँची-परखी खबरें, अवसर, लेख और अनोखी दुनिया।",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6EF",
+  "theme_color": "#1E7F47",
+  "lang": "hi",
+  "dir": "ltr",
+  "categories": ["news", "education"],
+  "icons": [
+    {"src": "/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "आज का बुलेटिन", "url": "/?source=app-shortcut#latest", "icons": [{"src": "/app/icon-192.png", "sizes": "192x192"}]},
+    {"name": "लेख", "url": "/lekh/?source=app-shortcut", "icons": [{"src": "/app/icon-192.png", "sizes": "192x192"}]},
+    {"name": "अवसर", "url": "/?source=app-shortcut#avsar", "icons": [{"src": "/app/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

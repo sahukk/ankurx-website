@@ -14,6 +14,9 @@
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1E7F47">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 96V58' stroke='%231E7F47' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M50 62C34 60 16 46 12 18c24 2 38 18 38 44z' fill='%231E7F47'/%3E%3Cpath d='M50 62c16-2 34-16 38-44-24 2-38 18-38 44z' fill='%232F6BFF'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -205,6 +208,15 @@ footer{padding-block:24px 32px;color:var(--ink2);font-size:.92rem}
 @keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.tk-move{animation:none}.tk-move>span+span{display:none}.tk-track{text-overflow:ellipsis}}
 #books-promo{padding-block:8px 28px}
+
+/* app install bar (PWA) */
+.appbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:10px;max-width:620px;margin:0 auto;background:var(--paper);color:var(--ink);border:2px solid var(--leaf);border-radius:14px;padding:8px 10px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.appbar img{width:40px;height:40px;border-radius:10px;flex:none}
+.appbar span{flex:1;font-size:.88rem;line-height:1.35}
+.appbar button{font:inherit;cursor:pointer;border:0;border-radius:10px}
+.appbar .add{background:var(--leaf);color:#fff;font-weight:700;padding:6px 14px}
+.appbar .x{background:none;color:var(--ink2);font-size:1.1rem;padding:4px 6px}
+.appfoot{font:inherit;cursor:pointer;background:none;border:1px solid var(--leaf);color:var(--leaf);border-radius:8px;padding:2px 10px;margin-top:6px}
 
 /* ---- लेख (articles) ---- */
 .lekh{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 20px 26px;margin:18px 0 28px}
@@ -522,6 +534,21 @@ footer{padding-block:24px 32px;color:var(--ink2);font-size:.92rem}
     <a href="https://x.com/ankurx_in" target="_blank" rel="noopener">X</a>
     <a href="https://www.linkedin.com/company/ankurx" target="_blank" rel="noopener">LinkedIn</a>
   </nav>
+  <button id="appfoot" class="appfoot" type="button" hidden>📲 AnkurX ऐप फ़ोन में जोड़ें</button>
+  <div id="appbar" class="appbar" hidden role="dialog" aria-label="AnkurX ऐप"><img src="/app/icon-192.png" alt=""><span><b>AnkurX ऐप</b> फ़ोन में जोड़ें: एक टैप में खुलेगा, और पढ़े हुए लेख बिना इंटरनेट भी</span><button id="appadd" class="add" type="button">जोड़ें</button><button id="appx" class="x" type="button" aria-label="बंद करें">✕</button></div>
+  <script>
+  (function(){
+    if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}
+    var dp=null,bar=document.getElementById("appbar"),foot=document.getElementById("appfoot");
+    function inApp(){return matchMedia("(display-mode: standalone)").matches||navigator.standalone}
+    function ask(){if(!dp)return;dp.prompt();dp.userChoice.then(function(){bar.hidden=true;foot.hidden=true;dp=null})}
+    addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;if(inApp())return;foot.hidden=false;
+      var t=+localStorage.getItem("appx")||0;if(Date.now()-t>7*864e5)bar.hidden=false});
+    document.getElementById("appadd").addEventListener("click",ask);foot.addEventListener("click",ask);
+    document.getElementById("appx").addEventListener("click",function(){bar.hidden=true;try{localStorage.setItem("appx",Date.now())}catch(e){}});
+    addEventListener("appinstalled",function(){bar.hidden=true;foot.hidden=true;dp=null});
+  })();
+  </script>
 </footer>
 </body>
 </html>
