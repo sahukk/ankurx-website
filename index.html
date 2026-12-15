@@ -499,7 +499,7 @@ footer{padding-block:24px 32px;color:var(--ink2);font-size:.92rem}
     const label=o=>o.st==="closed"?"बंद":o.st==="soon"?(o.days===0?"आज अंतिम दिन":o.days+" दिन बाकी"):"खुला";
     $("#opps").innerHTML=items.length?items.map(o=>`<div class="opp ${o.st==="closed"?"is-closed":""}"><div><h3>${esc(o.title)}</h3>
       <p>${esc(o.org||"")}${o.eligibility?" · "+esc(o.eligibility):""}</p>
-      <div class="meta">${o.lastDate?`<span>अंतिम तिथि: ${esc(shortDate(o.lastDate))}</span>`:""}${o.district?`<span>📍 ${esc(o.district)}</span>`:""}${o.url?`<a href="${esc(o.url)}" target="_blank" rel="noopener">आधिकारिक वेबसाइट</a>`:""}</div></div>
+      <div class="meta">${o.lastDate?`<span>अंतिम तिथि: ${esc(shortDate(o.lastDate))}</span>`:""}${o.district?`<span>📍 ${esc(o.district)}</span>`:""}${o.checked?`<span>जाँच: ${esc(shortDate(o.checked))}</span>`:""}${o.url?`<a href="${esc(o.url)}" target="_blank" rel="noopener">आधिकारिक वेबसाइट</a>`:""}</div></div>
       <span class="st ${o.st}">${label(o)}</span></div>`).join("")
       :'<div class="panel"><b>जल्द शुरू हो रहा है।</b><p class="sub" style="margin:.3em 0 0">यहाँ हर अवसर उसकी अंतिम तिथि और आधिकारिक लिंक के साथ दिखेगा। जाँच के बाद ही कोई अवसर जोड़ा जाता है।</p></div>';
   }
