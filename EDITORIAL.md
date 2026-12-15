@@ -66,3 +66,25 @@ Always leave out: other states' domicile-only recruitment; private-company or pl
 
 Each item shows "checked on <date>" and the official notice link; it drops off the board after its last date. No promise of live status updates or of answering individual queries.
 Weekly cycle: change-checker collects new notices → Claude reads each official notice, fills eligibility / last date / fee / link and the tags → editor approves on a review sheet (Sunday) → publish.
+
+## Avsar weekly routine (cloud, from 2026-12-19)
+Two cloud tasks. Both read this section first.
+
+**A. Avsar draft — Saturday 18:30 IST.** id = `avsar-YYYY-MM-DD` (that Saturday's IST date).
+1. Read `data/opportunities.json`: do not propose anything already on the board (same advertisement number/notice).
+2. Check these official sources (official pages only; aggregator/coaching sites may be used only as *leads*, never as the source):
+   - BPSC: POST `https://bpsc.bihar.gov.in/wp-admin/admin-ajax.php` with `action=fetch_category_data&category=all&subcategory=all&page_group=home&page=1&post_per_page=40&year=&search_term=` → JSON `data.posts[].fields` (home_date, home_advertisement_no, home_subject_details, PDF links inside home_view_download). New advertisements have an "Important Notice" PDF (dates) and an "Advertisement" PDF (eligibility).
+   - BSSC (bssc.bihar.gov.in), CSBC (csbc.bihar.gov.in), BPSSC (bpssc.bihar.gov.in), Bihar scholarships / Student Credit Card (7nishchay-yuvaupmission.bihar.gov.in, pmsonline.bihar.gov.in).
+   - National (only big ones): upsc.gov.in/examinations/active-exams, ssc.gov.in, rrbapply.gov.in / indianrailways.gov.in, joinindianarmy.nic.in (Agniveer), scholarships.gov.in (NSP), pminternship.mca.gov.in.
+   - The 9 district sites: `https://<d>.nic.in/notice_category/recruitment/` for d = muzaffarpur, vaishali, sitamarhi, sheohar, eastchamparan, westchamparan, darbhanga, madhubani, samastipur (notice PDFs are on cdn.s3waas.gov.in). Also LNMU (lnmu.ac.in) and BRABU (brabu.ac.in) notices.
+3. For every candidate, open the official notice itself. Many PDFs are scanned images: read them with the Read tool (render pages to PNG with `pdftoppm -r 90 -png` if needed). Take title, number of posts, eligibility, age, pay (for contract posts), last date (and fee last date), and the notice https link from the notice — never from memory or a third-party site.
+4. Keep only items that are open now (last date ≥ 3 days ahead) and fit the catchment rules above. Leave out: merit lists, claim/objection notices, status updates, results, admit cards, cancelled ads, senior/specialist posts, other states' domicile posts, anything with no official notice. Aim for quality: 0 items is acceptable.
+5. Write `drafts/<id>.json` = `{"id":..., "checked":"YYYY-MM-DD", "items":[...]}`; each item has exactly the board fields: `title, org, eligibility, lastDate (YYYY-MM-DD; if fee and form dates differ use the earlier), district (or "पूरा बिहार" / "पूरा भारत"), tag (Local|Bihar|National), level (10th|12th|ITI-diploma|graduate|PG), url (https official notice), checked`. Hindi text, plain and short (eligibility ≤ 300 characters, include the application window). Validate it loads as JSON.
+6. Commit it on branch `drafts` only (never main) and push.
+7. Email sahukk@gmail.com, subject exactly `AnkurX अवसर ड्राफ़्ट: <D Month YYYY in Hindi> [<id>]`. Body in Hindi: each item numbered with tag, title, org, eligibility, last date, link; then a short "जाँचे गए पर छोड़े गए" list with reasons; then reply instructions: `OK` (सब लगाओ) / `n हटाओ` / `n तिथि: YYYY-MM-DD` / `रोको` (कुछ नहीं), and the line `आपकी "OK" के बिना कुछ भी प्रकाशित नहीं होगा। जवाब रविवार शाम 6 बजे तक दें।` If there are 0 new items, still email saying so (with the checked list).
+
+**B. Avsar publish — Sunday 18:30 IST.** Find this week's draft (`drafts/avsar-<Saturday date>.json` on branch drafts) and the editor's reply in that Gmail thread (only replies from sahukk@gmail.com count).
+- Reply `OK` → add all items; `n हटाओ` → drop item n (other items count as approved only if the reply also says OK or contains only हटाओ/तिथि lines); `n तिथि: …` → fix lastDate; `रोको` or no reply → add nothing.
+- Always (even with no reply): remove items from `data/opportunities.json` whose lastDate is before today (IST); set `"updated"` to today.
+- Validate with `python3 tools/publish.py check`, then `git checkout -- data/index.json` (do not commit index.json), commit ONLY `data/opportunities.json` to main with message `Avsar <id>`, pull --rebase, push.
+- Email sahukk@gmail.com, subject `AnkurX अवसर प्रकाशित: [<id>]` (or `AnkurX अवसर: कुछ नहीं जोड़ा [<id>]`): what was added, what was removed as expired, link https://ankurx.in/#avsar.
