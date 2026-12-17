@@ -2,7 +2,7 @@
  "id": "2026-12-17-am",
  "date": "2026-12-17",
  "slot": "am",
- "unreviewed": true,
+ "unreviewed": false,
  "items": [
   {
    "cat": "job",
@@ -22,9 +22,9 @@
   },
   {
    "cat": "job",
-   "head": "लनामिवि के 8 बीएड कॉलेजों में एमएड की पढ़ाई शुरू",
-   "body": "ललित नारायण मिथिला विश्वविद्यालय के 8 बीएड कॉलेजों में अब एमएड शुरू हो गया है। इसे विद्यार्थियों के लिए बड़ी राहत बताया गया है।",
-   "source": "प्रभात खबर, 16 दिसंबर",
+   "head": "आठ बीएड कॉलेजों में शुरू होगी एमए इन एजुकेशन की पढ़ाई",
+   "body": "ललित नारायण मिथिला विश्वविद्यालय, दरभंगा के आठ बीएड कॉलेजों में अगले शैक्षणिक सत्र से एमए इन एजुकेशन की पढ़ाई शुरू होगी। विश्वविद्यालय की विद्वत परिषद ने इस प्रस्ताव को मंजूरी दे दी है। यह पाठ्यक्रम समस्तीपुर, दरभंगा और मधुबनी जिलों के कॉलेजों में शुरू होगा, जिससे शिक्षा विषय के उच्च अध्ययन का नया विकल्प मिलेगा।",
+   "source": "हिन्दुस्तान, 17 दिसंबर",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzhyNTdwUzdGYk5yaVZ3bTNZN0dablBZX0VzZXNMUk9jRzhoZGVId0ZfZzFNcEdwNW1melRBVlgyN05TeHptUXdMc0c0ZEZ5b2VfZjhGWGxTeU5UU2dmSndBNmxobnh3S0ZaSUpCNnYxUThTcVU4c3cwQmtTQjJKM290STEwNmpGN1F4R2F6NW16aUFkMTN2eEV4RHDSAaIBQVVfeXFMTUQzdU9VbzFBSTVEWmc4OFZBaF9SRkZHMlRwbkl6aFhZbUlFSE9mWXBUVG9xTGU2cWp2UzRsVVJGUEJMTTVLLTJYcG82ZVRubTNISUVBRUJWeWRiU1VQTHdiUkhibE4wM0Y2MElDS1cxdjBOUVUwaFJFclRueE5DVFk5Vld0Q0Z4M1czdEpEb2tPeDd2WXI5czdnc3d0Y0VnQm1R?oc=5",
    "district": "दरभंगा"
   },
