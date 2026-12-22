@@ -60,6 +60,16 @@ nav{display:flex;gap:4px;flex-wrap:wrap}
 nav a{color:var(--ink2);text-decoration:none;padding:5px 12px;border-radius:999px;font-weight:500;font-size:.95rem}
 nav a:hover{background:var(--leaf-soft);color:var(--ink)}
 nav a[aria-current="page"]{background:var(--ink);color:var(--ground)}
+nav .dd{position:relative}
+nav .dd summary{list-style:none;cursor:pointer;color:var(--ink2);padding:5px 12px;border-radius:999px;font-weight:500;font-size:.95rem}
+nav .dd summary::-webkit-details-marker{display:none}
+nav .dd summary::after{content:"▾";margin-left:5px;font-size:.8em}
+nav .dd summary:hover,nav .dd[open] summary{background:var(--leaf-soft);color:var(--ink)}
+nav .dd summary[aria-current="page"]{background:var(--ink);color:var(--ground)}
+nav .ddm{position:absolute;right:0;top:calc(100% + 6px);min-width:230px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.18);padding:6px;display:grid;gap:2px;z-index:20}
+nav .ddm a{border-radius:8px;padding:9px 12px;font-size:.95rem}
+@media (max-width:820px){nav .dd{position:static}nav .ddm{left:16px;right:16px;top:100%}nav .ddm a{padding:11px 12px;font-size:1rem}}
+@media (max-width:520px){nav .dd summary{padding:4px 9px;font-size:.88rem}}
 
 .hero{padding-block:38px 26px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
 .hero > *{min-width:0}
@@ -336,10 +346,11 @@ footer{padding-block:24px 32px;color:var(--ink2);font-size:.92rem}
       <a href="/lekh/" data-nav="lekh" aria-current="page">लेख</a>
       <a href="/veda/" data-nav="veda">वेद</a>
       <a href="/anokhi/" data-nav="anokhi">अनोखी दुनिया</a>
-      <a href="/books/" data-nav="books">Books</a>
+      <details class="dd"><summary data-nav="books">Books</summary><div class="ddm" lang="en"><a href="/books/">All Books</a><a href="/books/authors/#guidelines">Guidelines for Authors</a><a href="/books/authors/#rules">Rules and Policies</a><a href="/books/authors/#agreement">Author Agreement</a></div></details>
       <a href="/#about" data-nav="about">हमारे बारे में</a>
     </nav>
   </div>
+<script>(function(){var d=document.querySelector("nav .dd");if(!d)return;document.addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest(".ddm a"))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus()}})})()</script>
 </header>
 <main><div class="wrap">
 <section><h2>लेख</h2><p class="sub">खबर के पीछे की समझ: इतिहास, समाज और संस्कृति पर लेख।</p><div class="llist"><a class="lcard" href="/lekh/anokhi-2026-12-20-thand-kyon/"><h3>इतनी ठंड यहाँ क्यों है? कोहरा, पछुआ और हिमालय की बर्फ़ का रिश्ता</h3><small>20 दिसंबर 2026</small><p>अनोखी दुनिया: सूरज जनवरी में सबसे पास, फिर भी ठंड क्यों? पृथ्वी का झुकाव, पश्चिमी विक्षोभ और पछुआ, गंगा के मैदान का कोहरा और &#x27;कोल्ड डे&#x27;, बचाव के ज़रूरी उपाय; साथ में राजगीर के गर्म कुंडों का विज्ञान और इंसानी शरीर की सीमाएँ।</p></a>
