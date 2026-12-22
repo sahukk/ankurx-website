@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Authors · AnkurX Books</title>
+<meta name="description" content="Publish with AnkurX Books: guidelines for authors, rules and policies, and the author agreement. No fees; royalty-share; e-signature.">
+<meta property="og:title" content="For Authors · AnkurX Books">
+<meta property="og:description" content="Guidelines for authors, rules and policies, and the author agreement of AnkurX Books.">
+<meta property="og:url" content="https://ankurx.in/books/authors/">
+<meta name="theme-color" content="#1E7F47">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 96V58' stroke='%231E7F47' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M50 62C34 60 16 46 12 18c24 2 38 18 38 44z' fill='%231E7F47'/%3E%3Cpath d='M50 62c16-2 34-16 38-44-24 2-38 18-38 44z' fill='%232F6BFF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
+<style>
+/* Mithila painted border + clean newsroom column. Views switch by #hash: home, b-<id>, archive, avsar, about. */
+:root{
+  --ground:#F4F6EF; --paper:#FFFFFF; --ink:#16213A; --ink2:#4A5468; --line:#D9DED0;
+  --leaf:#1E7F47; --leaf-soft:#E2F1E7; --turmeric:#E3A21A; --vermilion:#C2381F; --x:#2F6BFF;
+  --warn-bg:#FFF3D6; --bad-bg:#FBE4DF;
+  --display:"Rozha One","Tiro Devanagari Hindi",Georgia,serif;
+  --body:"Mukta","Noto Sans Devanagari",system-ui,sans-serif;
+  --brand:"Bricolage Grotesque","Mukta",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --ground:#0F1512; --paper:#161E1A; --ink:#EEF2EA; --ink2:#AEB8AC; --line:#2A352F;
+  --leaf:#4CC27E; --leaf-soft:#1A2C22; --turmeric:#F0B53A; --vermilion:#F0705A; --x:#7FA6FF;
+  --warn-bg:#3A2E10; --bad-bg:#3A1C17; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --ground:#0F1512; --paper:#161E1A; --ink:#EEF2EA; --ink2:#AEB8AC; --line:#2A352F;
+  --leaf:#4CC27E; --leaf-soft:#1A2C22; --turmeric:#F0B53A; --vermilion:#F0705A; --x:#7FA6FF;
+  --warn-bg:#3A2E10; --bad-bg:#3A1C17; color-scheme:dark}
+*{box-sizing:border-box}
+html{font-size:18px;scroll-padding-top:80px}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);line-height:1.6}
+[hidden]{display:none!important}
+a{color:var(--leaf)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--x);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.band{height:22px;background:
+  linear-gradient(var(--vermilion),var(--vermilion)) 0 2px/100% 2px no-repeat,
+  linear-gradient(var(--vermilion),var(--vermilion)) 0 18px/100% 2px no-repeat,
+  radial-gradient(circle,var(--turmeric) 2.6px,transparent 3px) 0 0/16px 22px repeat-x,
+  conic-gradient(from 135deg at 50% 70%,var(--leaf) 0 90deg,transparent 0) 8px 4px/16px 12px repeat-x}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--ground) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ground)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:10px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.logo svg{width:38px;height:38px;flex:none}
+.word{font-family:var(--brand);font-weight:800;font-size:1.4rem;letter-spacing:-.02em;line-height:1}
+.tm{font-size:.42em;font-weight:700;vertical-align:super;line-height:0;margin-left:1px;letter-spacing:0}
+.word b{color:var(--x)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--ink2);text-decoration:none;padding:5px 12px;border-radius:999px;font-weight:500;font-size:.95rem}
+nav a:hover{background:var(--leaf-soft);color:var(--ink)}
+nav a[aria-current="page"]{background:var(--ink);color:var(--ground)}
+
+.hero{padding-block:38px 26px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.hero > *{min-width:0}
+.kicker{font-weight:700;color:var(--vermilion);letter-spacing:.04em;font-size:.9rem}
+h1{font-family:var(--brand);font-weight:800;font-size:clamp(3rem,9vw,5.2rem);line-height:.95;margin:.15em 0 .1em;letter-spacing:-.03em}
+h1 b{color:var(--x)}
+.tag{font-family:var(--display);font-size:clamp(1.6rem,4.4vw,2.5rem);line-height:1.25;margin:.2em 0 .5em;text-wrap:balance}
+.tag span{color:var(--leaf)}
+.lead{color:var(--ink2);font-size:1.08rem;max-width:34em;margin:0 0 1.2em}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:700;padding:10px 17px;border-radius:10px;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+.btn.main{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.soon{font-size:.72rem;font-weight:700;background:var(--turmeric);color:#16213A;border-radius:6px;padding:1px 6px}
+.emblem{aspect-ratio:1;max-width:100%;border-radius:50%;background:var(--paper);border:2px solid var(--line);display:grid;place-items:center;position:relative}
+.emblem::before{content:"";position:absolute;inset:14px;border-radius:50%;border:3px double var(--vermilion)}
+.emblem svg{width:60%;height:auto;position:relative}
+
+section{padding-block:28px}
+h2{font-family:var(--display);font-weight:400;font-size:1.85rem;margin:0 0 .2em;text-wrap:balance}
+.sub{color:var(--ink2);margin:0 0 1.1em}
+
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip-btn{font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink2);border-radius:999px;padding:4px 12px}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+input[type=search]{font:inherit;flex:1 1 220px;min-width:0;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+
+.bulletin{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.bhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line)}
+.bhead b{font-size:1.1rem}
+.bhead small{color:var(--ink2)}
+.pending{display:inline-block;vertical-align:2px;margin-left:6px;font-size:.74rem;font-weight:700;background:var(--warn-bg);color:var(--ink);border:1px solid var(--turmeric);border-radius:999px;padding:1px 9px}
+.item{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:14px 18px;border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.item:last-child{border-bottom:0}
+.item.flash{animation:flash 2s ease-out}
+@keyframes flash{from{background:var(--leaf-soft)}to{background:transparent}}
+.item > div{min-width:0}
+.chip{align-self:start;font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.c-job{background:var(--leaf-soft);color:var(--leaf)}
+.c-gen{background:color-mix(in srgb,var(--turmeric) 22%,transparent);color:var(--ink)}
+.c-new{background:color-mix(in srgb,var(--x) 16%,transparent);color:var(--x)}
+.item h3{margin:0;font-size:1.06rem;line-height:1.4}
+.item p{margin:.2em 0 0;color:var(--ink2);font-size:.96rem}
+.meta{display:flex;gap:6px 14px;flex-wrap:wrap;align-items:center;margin-top:6px;font-size:.84rem;color:var(--ink2)}
+.meta a{color:var(--ink2)}
+.act{font:inherit;font-size:.82rem;font-weight:700;border:1px solid var(--line);background:transparent;color:var(--ink2);border-radius:8px;padding:2px 9px;cursor:pointer;text-decoration:none}
+.act.wa{color:#128C4A;border-color:color-mix(in srgb,#128C4A 40%,var(--line))}
+.empty{padding:22px 18px;color:var(--ink2)}
+.note{font-size:.85rem;color:var(--ink2);margin-top:10px}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:12px;flex-wrap:wrap}
+
+.segs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.seg{border-top:4px solid var(--c);padding:12px 4px 4px}
+.seg h3{font-family:var(--display);font-weight:400;font-size:1.3rem;margin:0}
+.seg .when{font-size:.8rem;font-weight:700;color:var(--c)}
+.seg p{margin:.3em 0 0;color:var(--ink2);font-size:.95rem}
+a.seglink{display:block;text-decoration:none;color:inherit}
+a.seglink:hover h3{color:var(--c)}
+.seg .more{display:inline-block;margin-top:6px;font-weight:700;font-size:.9rem;color:var(--c)}
+
+.arch{display:grid;gap:10px}
+.day{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.day h3{margin:0 0 6px;font-size:1rem}
+.day ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.day a{text-decoration:none;color:var(--ink)}
+.day a:hover{text-decoration:underline}
+.day .slot{display:inline-block;min-width:3.6em;font-weight:700;color:var(--leaf)}
+.hits .item{border:1px solid var(--line);border-radius:12px;background:var(--paper);margin-bottom:8px}
+
+.opps{display:grid;gap:10px}
+.opp{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:4px 14px}
+.opp > div{min-width:0}
+.opp h3{margin:0;font-size:1.04rem}
+.opp p{margin:.2em 0 0;color:var(--ink2);font-size:.94rem}
+.st{align-self:start;font-size:.8rem;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.st.open{background:var(--leaf-soft);color:var(--leaf)}
+.st.soon{background:var(--warn-bg);color:var(--ink)}
+.st.closed{background:var(--bad-bg);color:var(--vermilion)}
+.opp.is-closed{opacity:.7}
+
+.districts{display:flex;flex-wrap:wrap;gap:8px}
+.districts span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 13px;font-weight:500}
+.districts span.more{border-style:dashed;color:var(--ink2)}
+.mission{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.mission > *{min-width:0}
+blockquote{margin:0;font-family:var(--display);font-size:1.4rem;line-height:1.45;border-left:4px solid var(--vermilion);padding-left:18px;text-wrap:balance}
+.promise{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.promise li{display:grid;grid-template-columns:22px 1fr;gap:8px}
+.promise li::before{content:"✓";color:var(--leaf);font-weight:700}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+
+footer{padding-block:24px 32px;color:var(--ink2);font-size:.92rem}
+.social{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.social span{font-weight:700;color:var(--ink)}
+.social a{font-weight:600;color:var(--leaf);text-decoration:none;padding:2px 0;background:none;border-radius:0}
+.social a:hover{text-decoration:underline}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot b{color:var(--ink)}
+.tmnote{margin:12px 0 0;font-size:.8rem;color:var(--ink2)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--ground);padding:8px 16px;border-radius:999px;font-weight:700;z-index:20}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;padding-block:22px}
+  .emblem{max-width:200px;justify-self:center;order:-1}
+  .segs{grid-template-columns:1fr 1fr}
+  .mission{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .segs{grid-template-columns:1fr}
+  .item{grid-template-columns:1fr}
+  .opp{grid-template-columns:1fr}
+  nav a{padding:4px 9px;font-size:.88rem}
+}
+@media (prefers-reduced-motion:reduce){.item.flash{animation:none}}
+
+/* ---- लेख (articles) ---- */
+.lekh{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 20px 26px;margin:18px 0 28px}
+.lekh .ltitle{font-family:var(--display);font-size:clamp(1.6rem,4.6vw,2.3rem);line-height:1.25;margin:.2em 0 .3em;color:var(--ink)}
+.lekh .byline{color:var(--ink2);margin:0 0 1em;font-size:.95rem}
+.lekh .lede{font-size:1.12rem;font-weight:500;border-left:4px solid var(--turmeric);padding:.2em 0 .2em .8em}
+.lekh h2{font-family:var(--display);font-size:1.45rem;margin:1.5em 0 .4em;color:var(--leaf)}
+.lekh p,.lekh li{font-size:1.06rem;line-height:1.85}
+.lekh ul,.lekh ol{padding-left:1.3em}
+.lekh li{margin:.45em 0}
+.compare{display:grid;gap:10px;margin:14px 0}
+.crow{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--ground)}
+.crow > div{line-height:1.7}
+.ctopic{font-weight:700;color:var(--vermilion)}
+.clab{font-weight:700;color:var(--ink2)}
+@media (min-width:720px){.crow{display:grid;grid-template-columns:9rem 1fr 1.4fr;gap:12px;align-items:start}}
+.lekh .wish{font-weight:700;color:var(--leaf);text-align:center;margin-top:1.4em}
+.lekh figure{margin:16px 0 20px}
+.lekh figure img{display:block;width:100%;max-height:520px;object-fit:contain;background:var(--ground);border-radius:10px}
+.lekh figcaption{font-size:.9rem;color:var(--ink2);text-align:center;margin-top:6px}
+.lekh blockquote{margin:12px 0 16px;padding:12px 16px;border-left:4px solid var(--leaf);background:var(--ground);border-radius:8px;font-size:1.06rem;line-height:1.8}
+.lekh .vidbox{position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#16213A}
+.lekh .vidbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lekh .vidwait{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+/* ---- Anokhi Duniya weekly stories ---- */
+.lekh .story{border-top:2px dashed var(--line);margin-top:1.6em;padding-top:.4em}
+.lekh .story .tag{display:inline-block;font-size:.85rem;font-weight:700;color:#fff;background:var(--vermilion);border-radius:999px;padding:2px 12px;margin-top:.8em}
+.lekh .story .sach{font-size:.95rem;color:var(--ink2);border-left:4px solid var(--leaf);padding-left:.7em}
+.lekh .kal{background:var(--ground);border:1px solid var(--line);border-left:6px solid var(--turmeric);border-radius:10px;padding:10px 14px;margin:12px 0}
+.lekh .kal b{color:var(--vermilion)}
+.lekh .embed{display:flex;justify-content:center;margin:12px 0}
+/* ---- infographic: distance bars + timeline ---- */
+.infog{--bar:#1E7F47;--bar-hi:#2F6BFF;background:var(--ground);border:1px solid var(--line);border-radius:12px;padding:16px 14px;margin:18px 0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .infog{--bar:#3AA866;--bar-hi:#5A85E8}}
+:root[data-theme="dark"] .infog{--bar:#3AA866;--bar-hi:#5A85E8}
+.infog h3{font-family:var(--display);font-size:1.2rem;margin:0 0 .2em;color:var(--ink)}
+.infog .isub{font-size:.9rem;color:var(--ink2);margin:0 0 12px;line-height:1.6}
+.drow{display:grid;grid-template-columns:8.5rem 1fr 6.2rem;gap:8px;align-items:center;padding:5px 2px;border-radius:6px}
+.drow:hover{background:var(--paper)}
+.drow .dn{font-size:.95rem;line-height:1.3;color:var(--ink)}
+.drow .dn small{display:block;color:var(--ink2);font-size:.78rem}
+.drow .dt{height:14px;background:transparent;border-radius:4px}
+.drow .db{height:14px;min-width:3px;background:var(--bar);border-radius:0 4px 4px 0}
+.drow .dv{font-size:.88rem;color:var(--ink2);text-align:right;line-height:1.3}
+.drow.hi .dn{font-weight:700}.drow.hi .db{background:var(--bar-hi)}.drow.hi .dv{color:var(--ink);font-weight:700}
+.infog .inote{font-size:.85rem;color:var(--ink2);margin:10px 0 0;line-height:1.6}
+@media (max-width:560px){.drow{grid-template-columns:1fr 7.6rem;row-gap:2px}.drow .dn{grid-column:1/-1}.drow .dt{grid-column:1}
+  .drow .dv{font-size:.8rem;white-space:nowrap}}
+/* ---- scale diagram: Sun, planets, Voyager ---- */
+.sdiag{display:block;width:100%;height:auto;font-family:var(--body)}
+.sd-tall{display:none;max-width:420px;margin:0 auto}
+@media (max-width:640px){.sd-wide{display:none}.sd-tall{display:block}}
+.sd-axis{stroke:var(--line);stroke-width:3}
+.sd-axis2{stroke:var(--ink2);stroke-width:1.5}
+.sd-lead{stroke:var(--ink2);stroke-width:1}
+.sd-helio{fill:none;stroke:var(--ink2);stroke-width:2;stroke-dasharray:6 6}
+.sd-sun{fill:var(--turmeric)}
+.sd-pl{fill:var(--ink2)}
+.sd-earth{fill:var(--bar)}
+.sd-voy rect{fill:var(--bar-hi)}
+.sd-arrow{stroke:var(--bar-hi);stroke-width:2.5}
+.sd-head{fill:var(--bar-hi)}
+.sd-box{fill:var(--paper);stroke:var(--line)}
+.sd-pill{fill:var(--paper);stroke:var(--bar-hi);stroke-width:1.5}
+.sd-lab{fill:var(--ink);font-size:20px}
+.sd-sm{font-size:16px}.sd-xs{font-size:14px}.sd-xxs{font-size:12px}
+.sd-mut{fill:var(--ink2)}.sd-strong{font-weight:700}
+.tl{width:100%;border-collapse:collapse;font-size:.98rem}
+.tl th,.tl td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top;line-height:1.6}
+.tl th{color:var(--ink2);font-size:.85rem;font-weight:700}
+.tl td:first-child{white-space:nowrap;font-weight:700;color:var(--leaf)}
+.tl tr.hi td{background:var(--paper)}.tl tr.hi td:first-child{color:var(--vermilion)}
+@media (max-width:560px){.tl{font-size:.92rem}.tl td:first-child{white-space:normal;width:32%}}
+.sources{font-size:.92rem}
+.sources li{font-size:.92rem;line-height:1.6;word-break:break-word}
+.llist{display:grid;gap:12px;margin:18px 0 28px}
+.lcard{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:var(--ink)}
+.lcard h3{font-family:var(--display);font-size:1.3rem;margin:0 0 .3em;color:var(--leaf)}
+.lcard small{color:var(--ink2)}
+.lcard p{margin:.4em 0 0;line-height:1.7}
+
+/* ---- like + share bar ---- */
+.sbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 18px}
+.sbar .sb{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);
+  border-radius:999px;padding:7px 13px;font:600 .95rem var(--body);cursor:pointer;text-decoration:none;line-height:1}
+.sbar .sb:hover{border-color:var(--leaf)}
+.sbar .like[aria-pressed="true"]{background:var(--bad-bg);border-color:var(--vermilion);color:var(--vermilion)}
+.sbar .like .n{min-width:1ch}
+.sbar .wa{color:#128C4B}.sbar .fb{color:#1565D8}
+.sbar .note{font-size:.85rem;color:var(--ink2)}
+.sbar svg{width:18px;height:18px;fill:currentColor}
+
+.bhero{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;padding-block:34px 18px}
+.bhero h1{font-family:var(--display);font-weight:400;font-size:2.2rem;line-height:1.15;margin:0 0 10px}
+.bhero h1 .x{color:var(--x)}
+.bhero p{color:var(--ink2);margin:0 0 8px}
+.bhero .hi{font-size:.95rem}
+.blogo{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;justify-content:center}
+.blogo img{width:100%;max-width:320px;height:auto}
+.bhero>*,.book>*{min-width:0}
+main{overflow-wrap:anywhere}
+.blogo .dk{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .blogo .lt{display:none}:root:not([data-theme="light"]) .blogo .dk{display:block}}
+:root[data-theme="dark"] .blogo .lt{display:none}:root[data-theme="dark"] .blogo .dk{display:block}
+.book{display:grid;grid-template-columns:220px 1fr;gap:26px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;margin-block:18px}
+.book img{width:100%;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.book h3{font-family:var(--display);font-weight:400;font-size:1.6rem;margin:0}
+.book .st{font-size:1.05rem;color:var(--ink2);margin:2px 0 10px}
+.tag{display:inline-block;background:var(--warn-bg);color:var(--ink);border-radius:999px;padding:2px 12px;font-size:.85rem;font-weight:700;margin-bottom:10px}
+.book ul{margin:8px 0 12px;padding-left:20px}
+.facts{font-size:.9rem;color:var(--ink2)}
+.also{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.also div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
+.also b{display:block;margin-bottom:4px}
+.also small{color:var(--ink2)}
+h2.sec{font-family:var(--brand);font-size:1.3rem;margin:34px 0 8px}
+@media (max-width:720px){.bhero{grid-template-columns:1fr}.book{grid-template-columns:1fr}.book img{max-width:240px}}
+
+.also div{display:flex;flex-direction:column}
+.also small{flex:1}
+.buys{margin:12px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.buy{display:inline-block;background:var(--leaf);color:#fff;text-decoration:none;font-weight:700;font-size:.88rem;padding:7px 13px;border-radius:9px}
+.buy.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.buy:hover{filter:brightness(1.1)}
+.soon{margin:12px 0 0;font-size:.85rem;font-weight:700;color:var(--ink2)}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
+<style>
+.appbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:10px;max-width:620px;margin:0 auto;background:#fff;color:#16213A;border:2px solid #1E7F47;border-radius:14px;padding:8px 10px;box-shadow:0 6px 24px rgba(0,0,0,.18);font-family:"Mukta","Noto Sans Devanagari",system-ui,sans-serif}
+.appbar img{width:40px;height:40px;border-radius:10px;flex:none}.appbar span{flex:1;font-size:15px;line-height:1.35}
+.appbar button{font:inherit;cursor:pointer;border:0;border-radius:10px}.appbar .add{background:#1E7F47;color:#fff;font-weight:700;padding:6px 14px}.appbar .x{background:none;color:#4A5468;font-size:18px;padding:4px 6px}
+.appfoot{display:block;margin:10px auto 20px;font:inherit;cursor:pointer;background:none;border:1px solid #1E7F47;color:#1E7F47;border-radius:8px;padding:2px 10px}
+[hidden]{display:none!important}
+</style>
+<style>
+.ahero{padding-block:30px 6px}
+.ahero h1{font-family:var(--display);font-weight:400;font-size:2.2rem;line-height:1.15;margin:0 0 6px}
+.ahero p{color:var(--ink2);margin:0 0 8px;max-width:46em}
+.back{font-weight:700;color:var(--leaf);text-decoration:none;font-size:.92rem}
+.bar{position:sticky;top:64px;z-index:4;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;background:var(--ground);padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:8px}
+.toc{display:flex;gap:6px;flex-wrap:wrap}
+.toc a{font-weight:700;font-size:.9rem;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:4px 12px}
+.toc a:hover{border-color:var(--leaf)}
+.lang{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang button{font:inherit;font-weight:700;font-size:.9rem;border:0;background:transparent;color:var(--ink);padding:4px 14px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--ground)}
+.nojs .lang{display:none}
+html:not(.nojs) body:not(.hi) .hi-b{display:none}
+body.hi .en-b{display:none}
+.doc{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px 24px;margin:18px 0 26px;scroll-margin-top:130px}
+.doc h2{font-family:var(--display);font-weight:400;font-size:1.65rem;line-height:1.25;margin:0 0 4px;color:var(--leaf)}
+.doc h3{font-size:1.08rem;margin:1.3em 0 .3em}
+.doc p,.doc li{line-height:1.75;font-size:1rem}
+.doc ul{padding-left:1.2em;margin:.3em 0}
+.doc li{margin:.25em 0}
+.doc .ver{color:var(--ink2);font-size:.88rem;font-style:italic;margin:0 0 .8em}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.dl a{display:inline-block;background:var(--leaf);color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;padding:7px 14px;border-radius:9px}
+.dl a.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:12px 0}
+.keys div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--ground)}
+.keys b{display:block;color:var(--vermilion);font-size:.95rem}
+.keys span{font-size:.94rem;color:var(--ink2);line-height:1.55}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--leaf)}
+@media (max-width:560px){.bar{top:0;position:static}.doc{padding:16px 14px 18px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="sprout" viewBox="0 0 100 100">
+      <path d="M50 96 V58" stroke="var(--leaf)" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <path d="M50 62 C34 60 16 46 12 18 C36 20 50 36 50 62 Z" fill="var(--leaf)"/>
+      <path d="M50 62 C66 60 84 46 88 18 C64 20 50 36 50 62 Z" fill="var(--x)"/>
+      <path d="M22 30 L50 60 M78 30 L50 60" stroke="var(--paper)" stroke-width="3" stroke-linecap="round" fill="none" opacity=".75"/>
+      <circle cx="50" cy="96" r="3.5" fill="var(--turmeric)"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="band" aria-hidden="true"></div>
+<header>
+  <div class="wrap top">
+    <a class="logo" href="/" aria-label="AnkurX मुखपृष्ठ"><svg aria-hidden="true"><use href="/#sprout"/></svg><span class="word">Ankur<b>X</b><sup class="tm">™</sup></span></a>
+    <nav aria-label="मुख्य">
+      <a href="/" data-nav="home">आज</a>
+      <a href="/#archive" data-nav="archive">पुराने बुलेटिन</a>
+      <a href="/#avsar" data-nav="avsar">अवसर</a>
+      <a href="/lekh/" data-nav="lekh">लेख</a>
+      <a href="/veda/" data-nav="veda">वेद</a>
+      <a href="/anokhi/" data-nav="anokhi">अनोखी दुनिया</a>
+      <a href="/books/" data-nav="books" aria-current="page">Books</a>
+      <a href="/#about" data-nav="about">हमारे बारे में</a>
+    </nav>
+  </div>
+</header>
+<main><div class="wrap">
+<section class="ahero">
+  <a class="back" href="/books/">← AnkurX Books</a>
+  <h1>For Authors <span style="color:var(--ink2)">· लेखकों के लिए</span></h1>
+  <p class="en-b">Want to publish your book with AnkurX Books? Read our guidelines, our rules and policies, and the author agreement. There is no fee for publishing: the author keeps the copyright and shares the income from sales.</p>
+  <p class="hi-b" lang="hi">क्या आप अपनी पुस्तक अंकुरएक्स बुक्स से प्रकाशित कराना चाहते हैं? हमारे दिशानिर्देश, नियम और नीतियाँ, और लेखक अनुबंध पढ़ें। प्रकाशन का कोई शुल्क नहीं है: कॉपीराइट लेखक के पास रहता है और बिक्री की आय में लेखक की साझेदारी होती है।</p>
+</section>
+<div class="bar">
+  <nav class="toc" aria-label="On this page">
+    <a href="#guidelines"><span class="en-b">Guidelines for Authors</span><span class="hi-b" lang="hi">लेखकों के लिए दिशानिर्देश</span></a>
+    <a href="#rules"><span class="en-b">Rules and Policies</span><span class="hi-b" lang="hi">नियम और नीतियाँ</span></a>
+    <a href="#agreement"><span class="en-b">Author Agreement</span><span class="hi-b" lang="hi">लेखक अनुबंध</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="hi" aria-pressed="false" lang="hi">हिन्दी</button></div>
+</div>
+
+<article class="doc" id="guidelines">
+<div class="en-b"><h2>AnkurX Books — Guidelines for Authors</h2>
+<p class="ver">Version 1, 22 December 2026</p>
+<p>AnkurX Books is the publishing imprint of AnkurX, Muzaffarpur, Bihar. We publish carefully edited books in Hindi and English, in print and as ebooks. These guidelines explain what we publish, how to send your manuscript, and what happens after that.</p>
+<h3>1. What we publish</h3>
+<ul>
+<li>Academic and science books by teachers and researchers, including textbooks and reference books.</li>
+<li>Books that help students: study guides, exam preparation, career guidance.</li>
+<li>Hindi writing, especially from North Bihar: fiction, poetry, memoir, essays, biography, local history and culture.</li>
+<li>Books on society, education, health and public life, written for general readers.</li>
+<li>Books in Bajjika and other languages of the region may also be considered.</li>
+</ul>
+<h3>2. What we do not publish</h3>
+<ul>
+<li>Copied (plagiarised) material, or work that breaks anyone's copyright.</li>
+<li>Material that spreads hatred against any religion, caste, community, gender or region, or that encourages violence.</li>
+<li>Defamatory material, or private information about real people published without their consent.</li>
+<li>Sexually explicit material.</li>
+<li>Anything else that breaks the law of India.</li>
+</ul>
+<h3>3. How to send your manuscript</h3>
+<ul>
+<li>Send an email with the subject "Manuscript: [title of the book]".</li>
+<li>Attach: (a) the complete manuscript, or the first three chapters with a table of contents; (b) a short summary of the book (300–500 words); (c) a short introduction to yourself (100–200 words); (d) your phone number.</li>
+<li>File format: Microsoft Word (.docx) or Google Doc. Please do not send only a PDF.</li>
+<li>Hindi text must be typed in a Unicode font (for example Mangal, Nirmala UI, Kokila or Noto Sans Devanagari). Older non-Unicode fonts such as Kruti Dev cannot be used directly.</li>
+<li>Pictures: send each picture as a separate file (JPG or PNG), at least 300 dpi, with a caption and its source.</li>
+<li>Tables: make them in Word or Excel, not as pictures.</li>
+</ul>
+<h3>4. Writing and preparing the book</h3>
+<ul>
+<li>Use one spelling style throughout (for example for nukta and chandrabindu) and the same form for every name.</li>
+<li>Give the source of every fact, figure and quotation: a references list at the end of each chapter or at the end of the book.</li>
+<li>Take written permission for pictures, maps or long quotations from other books, websites or people. A short quotation with its source is usually enough without permission.</li>
+<li>If you used an AI tool (for example for translation or language help), tell us. You remain responsible for every word of the book.</li>
+<li>Recommended length: 80 to 300 printed pages. Shorter or longer books can be discussed.</li>
+</ul>
+<h3>5. What happens after you send the manuscript</h3>
+<ul>
+<li>Step 1, review (within about 3 weeks): we read the manuscript and tell you whether we can publish it, and what changes are needed.</li>
+<li>Step 2, agreement: if we accept the book, we sign the AnkurX Books Author Publishing Agreement with you, electronically (Aadhaar eSign or another legal e-signature), so you do not need to travel. The copyright stays with you.</li>
+<li>Step 3, editing: language editing and proofreading. All changes are shown to you; changes in meaning are made only with your consent.</li>
+<li>Step 4, design: page layout and cover. You see and approve the cover.</li>
+<li>Step 5, final proof: you read the complete book and give written approval (email or WhatsApp is enough). We do not publish without your approval.</li>
+<li>Step 6, ISBN and publication: we give the book an AnkurX Books ISBN and publish it in print (print-on-demand) and/or as an ebook.</li>
+<li>Step 7, promotion: through ankurx.in, AnkurX social media and the WhatsApp channel. We also ask you to share it with your readers.</li>
+<li>Usual time from accepted manuscript to publication: 1 to 3 months.</li>
+</ul>
+<h3>6. Money</h3>
+<ul>
+<li>Under our royalty-share model, the author pays no fee for editing, design, ISBN or publication.</li>
+<li>The author receives the share of net income from sales written in the agreement, with a sales statement every six months.</li>
+<li>Authors can buy copies of their own book at printing cost plus postage.</li>
+<li>Please be careful: AnkurX Books will never ask you for money by phone or WhatsApp outside a signed agreement.</li>
+</ul>
+<h3>7. Contact</h3>
+<ul>
+<li>Email: <a href="mailto:sahukk@gmail.com">sahukk@gmail.com</a> (AnkurX Books)</li>
+<li>Website: ankurx.in</li>
+<li>Address: AnkurX Books, Muzaffarpur, Bihar</li>
+</ul></div>
+<div class="hi-b" lang="hi"><h2>अंकुरएक्स बुक्स — लेखकों के लिए दिशानिर्देश</h2>
+<p class="ver">संस्करण 1, 22 दिसंबर 2026</p>
+<p>अंकुरएक्स बुक्स, मुज़फ़्फ़रपुर (बिहार) स्थित अंकुरएक्स की प्रकाशन इकाई है। हम हिंदी और अंग्रेज़ी में सावधानी से संपादित पुस्तकें मुद्रित रूप में और ई-बुक के रूप में प्रकाशित करते हैं। ये दिशानिर्देश बताते हैं कि हम क्या प्रकाशित करते हैं, पांडुलिपि कैसे भेजें, और उसके बाद क्या होता है।</p>
+<h3>1. हम क्या प्रकाशित करते हैं</h3>
+<ul>
+<li>शिक्षकों और शोधकर्ताओं की शैक्षणिक और विज्ञान की पुस्तकें, पाठ्यपुस्तकें और संदर्भ-ग्रंथ।</li>
+<li>विद्यार्थियों के काम की पुस्तकें: अध्ययन-मार्गदर्शिका, परीक्षा की तैयारी, करियर मार्गदर्शन।</li>
+<li>हिंदी लेखन, विशेषकर उत्तर बिहार का: कथा-साहित्य, कविता, संस्मरण, निबंध, जीवनी, स्थानीय इतिहास और संस्कृति।</li>
+<li>समाज, शिक्षा, स्वास्थ्य और सार्वजनिक जीवन पर आम पाठकों के लिए लिखी पुस्तकें।</li>
+<li>बज्जिका और क्षेत्र की अन्य भाषाओं की पुस्तकों पर भी विचार किया जा सकता है।</li>
+</ul>
+<h3>2. हम क्या प्रकाशित नहीं करते</h3>
+<ul>
+<li>नक़ल की गई (प्लेजियरिज़्म) सामग्री, या ऐसी रचना जो किसी के कॉपीराइट का उल्लंघन करे।</li>
+<li>किसी धर्म, जाति, समुदाय, लिंग या क्षेत्र के विरुद्ध घृणा फैलाने वाली, या हिंसा को बढ़ावा देने वाली सामग्री।</li>
+<li>मानहानिकारक सामग्री, या वास्तविक लोगों की निजी जानकारी जो उनकी सहमति के बिना छापी जाए।</li>
+<li>अश्लील सामग्री।</li>
+<li>भारत के क़ानून का उल्लंघन करने वाली कोई भी अन्य सामग्री।</li>
+</ul>
+<h3>3. पांडुलिपि कैसे भेजें</h3>
+<ul>
+<li>"पांडुलिपि: [पुस्तक का शीर्षक]" विषय के साथ ईमेल भेजें।</li>
+<li>साथ में भेजें: (क) संपूर्ण पांडुलिपि, या विषय-सूची के साथ पहले तीन अध्याय; (ख) पुस्तक का संक्षिप्त सार (300–500 शब्द); (ग) अपना संक्षिप्त परिचय (100–200 शब्द); (घ) अपना फ़ोन नंबर।</li>
+<li>फ़ाइल का प्रारूप: माइक्रोसॉफ़्ट वर्ड (.docx) या गूगल डॉक। कृपया केवल PDF न भेजें।</li>
+<li>हिंदी पाठ यूनिकोड फ़ॉन्ट में टाइप होना चाहिए (जैसे मंगल, निर्मला UI, कोकिला या नोटो सैंस देवनागरी)। कृतिदेव जैसे पुराने नॉन-यूनिकोड फ़ॉन्ट सीधे उपयोग नहीं हो सकते।</li>
+<li>चित्र: हर चित्र अलग फ़ाइल (JPG या PNG) में, कम से कम 300 dpi, शीर्षक और स्रोत के साथ भेजें।</li>
+<li>तालिकाएँ: वर्ड या एक्सेल में बनाएँ, चित्र के रूप में नहीं।</li>
+</ul>
+<h3>4. पुस्तक लिखना और तैयार करना</h3>
+<ul>
+<li>पूरी पुस्तक में वर्तनी की एक ही शैली (जैसे नुक़्ता और चंद्रबिंदु) और हर नाम का एक ही रूप रखें।</li>
+<li>हर तथ्य, आँकड़े और उद्धरण का स्रोत दें: हर अध्याय के अंत में या पुस्तक के अंत में संदर्भ-सूची।</li>
+<li>दूसरी पुस्तकों, वेबसाइटों या व्यक्तियों से लिए गए चित्रों, नक़्शों या लंबे उद्धरणों के लिए लिखित अनुमति लें। स्रोत सहित छोटा उद्धरण सामान्यतः बिना अनुमति के चल जाता है।</li>
+<li>यदि आपने किसी AI टूल का उपयोग किया है (जैसे अनुवाद या भाषा-सहायता के लिए), तो हमें बताएँ। पुस्तक के हर शब्द की ज़िम्मेदारी आपकी ही रहेगी।</li>
+<li>अनुशंसित आकार: 80 से 300 मुद्रित पृष्ठ। इससे छोटी या बड़ी पुस्तकों पर बात की जा सकती है।</li>
+</ul>
+<h3>5. पांडुलिपि भेजने के बाद क्या होता है</h3>
+<ul>
+<li>चरण 1, समीक्षा (लगभग 3 सप्ताह में): हम पांडुलिपि पढ़कर बताते हैं कि क्या हम इसे प्रकाशित कर सकते हैं, और कौन-से बदलाव आवश्यक हैं।</li>
+<li>चरण 2, अनुबंध: पुस्तक स्वीकार होने पर आपके साथ अंकुरएक्स बुक्स लेखक प्रकाशन अनुबंध पर इलेक्ट्रॉनिक हस्ताक्षर (आधार ई-साइन या कोई अन्य मान्य ई-हस्ताक्षर) होते हैं, इसलिए आपको कहीं आना नहीं पड़ता। कॉपीराइट आपके पास ही रहता है।</li>
+<li>चरण 3, संपादन: भाषा-संपादन और प्रूफ़-रीडिंग। हर बदलाव आपको दिखाया जाता है; अर्थ में बदलाव केवल आपकी सहमति से होता है।</li>
+<li>चरण 4, डिज़ाइन: पृष्ठ-सज्जा और कवर। कवर आपको दिखाकर और आपकी स्वीकृति से तय होता है।</li>
+<li>चरण 5, अंतिम प्रूफ़: आप पूरी पुस्तक पढ़कर लिखित स्वीकृति देते हैं (ईमेल या व्हाट्सऐप पर्याप्त है)। आपकी स्वीकृति के बिना हम प्रकाशित नहीं करते।</li>
+<li>चरण 6, ISBN और प्रकाशन: हम पुस्तक को अंकुरएक्स बुक्स का ISBN देते हैं और उसे मुद्रित रूप (प्रिंट-ऑन-डिमांड) और/या ई-बुक के रूप में प्रकाशित करते हैं।</li>
+<li>चरण 7, प्रचार: ankurx.in, अंकुरएक्स के सोशल मीडिया और व्हाट्सऐप चैनल के माध्यम से। हम आपसे भी अपने पाठकों तक पहुँचाने का अनुरोध करते हैं।</li>
+<li>स्वीकृत पांडुलिपि से प्रकाशन तक सामान्य समय: 1 से 3 महीने।</li>
+</ul>
+<h3>6. पैसे की बात</h3>
+<ul>
+<li>हमारे रॉयल्टी-साझेदारी मॉडल में लेखक संपादन, डिज़ाइन, ISBN या प्रकाशन के लिए कोई शुल्क नहीं देता।</li>
+<li>लेखक को बिक्री की शुद्ध आय का वह हिस्सा मिलता है जो अनुबंध में लिखा है, हर छह महीने बिक्री-विवरण के साथ।</li>
+<li>लेखक अपनी पुस्तक की प्रतियाँ छपाई के ख़र्च और डाक-ख़र्च पर ख़रीद सकते हैं।</li>
+<li>सावधान रहें: अंकुरएक्स बुक्स हस्ताक्षरित अनुबंध के बाहर फ़ोन या व्हाट्सऐप पर कभी पैसे नहीं माँगेगा।</li>
+</ul>
+<h3>7. संपर्क</h3>
+<ul>
+<li>ईमेल: <a href="mailto:sahukk@gmail.com">sahukk@gmail.com</a> (अंकुरएक्स बुक्स)</li>
+<li>वेबसाइट: ankurx.in</li>
+<li>पता: अंकुरएक्स बुक्स, मुज़फ़्फ़रपुर, बिहार</li>
+</ul></div>
+<p class="dl"><a class="alt" href="/books/docs/AnkurX_Books_Author_Guidelines.pdf" download>PDF (English + हिन्दी)</a></p>
+</article>
+
+<article class="doc" id="rules">
+<div class="en-b"><h2>AnkurX Books — Rules and Policies</h2>
+<p class="ver">Version 1, 22 December 2026.</p>
+<h3>1. About AnkurX Books</h3>
+<ul>
+<li>AnkurX Books is the publishing imprint of AnkurX, a proprietorship firm of Dr. K. K. Sahu, Muzaffarpur, Bihar, registered under Udyam (UDYAM-BR-23-0139734) and with the ISBN Agency of India as a publisher.</li>
+<li>We publish books in Hindi and English, in print (print-on-demand) and as ebooks.</li>
+</ul>
+<h3>2. Publishing policy</h3>
+<ul>
+<li>Manuscripts are selected on quality, originality and usefulness to readers. Sending a manuscript does not mean it will be accepted.</li>
+<li>Every book we publish is edited and proofread, and is published only after the author's written approval of the final proof.</li>
+<li>The copyright of every book stays with its author. AnkurX Books receives only the publishing rights written in the signed agreement.</li>
+<li>Every book gets its own ISBN issued by AnkurX Books.</li>
+<li>The details are in the "Guidelines for Authors" and the "Author Publishing Agreement".</li>
+</ul>
+<h3>3. Fees and royalty</h3>
+<ul>
+<li>Under our royalty-share model there is no fee for authors. There are no hidden charges.</li>
+<li>Authors receive the share of net sales income written in their agreement, with a sales statement every six months.</li>
+<li>Any paid service that may be offered in future will have a published price list and a written agreement before any payment.</li>
+<li>AnkurX Books will never ask for money by phone, WhatsApp or social media outside a signed agreement. If anyone does this in our name, please tell us.</li>
+</ul>
+<h3>4. Content policy</h3>
+<ul>
+<li>We do not publish copied material, material that spreads hatred or encourages violence, defamatory material, sexually explicit material, or anything else unlawful in India.</li>
+<li>The views written in a book are the author's own. They are not necessarily the views of AnkurX Books.</li>
+<li>We check what we publish, but authors are responsible for the originality and accuracy of their work.</li>
+<li>If you believe a book published by us breaks your copyright or another right, write to us with details. We will look into it and reply within 15 days, and may stop sales while we check.</li>
+</ul>
+<h3>5. Buying our books</h3>
+<ul>
+<li>Print books are printed on demand and sold through our printing and selling partners. Orders, payment, delivery, returns and refunds for these purchases follow the policy of the platform where you buy.</li>
+<li>Ebooks are sold through ebook stores and follow the store's own policies.</li>
+<li>For a damaged or wrongly printed copy, contact the platform where you bought it, and also tell us so that we can help.</li>
+</ul>
+<h3>6. Privacy</h3>
+<ul>
+<li>Manuscripts and personal details sent to us are kept confidential. They are used only to review and publish the book, and are not shared with anyone outside our editorial and printing partners.</li>
+<li>An author's bank and tax details are used only to pay royalty.</li>
+<li>You may ask us at any time to delete a manuscript that we have not accepted.</li>
+</ul>
+<h3>7. Complaints and contact</h3>
+<ul>
+<li>Email: <a href="mailto:sahukk@gmail.com">sahukk@gmail.com</a> (AnkurX Books)</li>
+<li>Website: ankurx.in</li>
+<li>Address: AnkurX Books, Muzaffarpur, Bihar</li>
+<li>We try to reply to every message within 7 working days.</li>
+</ul>
+<h3>8. Law and changes</h3>
+<ul>
+<li>These rules are governed by the laws of India, and courts at Muzaffarpur, Bihar have jurisdiction.</li>
+<li>AnkurX Books may update these rules. The date of the latest version is shown at the top. Signed agreements are not affected by later changes unless both sides agree.</li>
+</ul></div>
+<div class="hi-b" lang="hi"><h2>अंकुरएक्स बुक्स — नियम और नीतियाँ</h2>
+<p class="ver">संस्करण 1, 22 दिसंबर 2026।</p>
+<h3>1. अंकुरएक्स बुक्स के बारे में</h3>
+<ul>
+<li>अंकुरएक्स बुक्स, अंकुरएक्स की प्रकाशन इकाई है, जो डॉ. के. के. साहु की प्रोप्राइटरशिप फ़र्म है, मुज़फ़्फ़रपुर (बिहार)। यह उद्यम (UDYAM-BR-23-0139734) के अंतर्गत और भारत की ISBN एजेंसी में प्रकाशक के रूप में पंजीकृत है।</li>
+<li>हम हिंदी और अंग्रेज़ी में पुस्तकें मुद्रित रूप (प्रिंट-ऑन-डिमांड) और ई-बुक के रूप में प्रकाशित करते हैं।</li>
+</ul>
+<h3>2. प्रकाशन नीति</h3>
+<ul>
+<li>पांडुलिपियों का चयन गुणवत्ता, मौलिकता और पाठकों के लिए उपयोगिता के आधार पर होता है। पांडुलिपि भेजने का अर्थ यह नहीं कि वह स्वीकार हो ही जाएगी।</li>
+<li>हमारी हर पुस्तक का संपादन और प्रूफ़-रीडिंग होती है, और अंतिम प्रूफ़ पर लेखक की लिखित स्वीकृति के बाद ही वह प्रकाशित होती है।</li>
+<li>हर पुस्तक का कॉपीराइट उसके लेखक के पास रहता है। अंकुरएक्स बुक्स को केवल वे प्रकाशन-अधिकार मिलते हैं जो हस्ताक्षरित अनुबंध में लिखे हैं।</li>
+<li>हर पुस्तक को अंकुरएक्स बुक्स द्वारा जारी अपना ISBN मिलता है।</li>
+<li>विस्तार "लेखकों के लिए दिशानिर्देश" और "लेखक प्रकाशन अनुबंध" में है।</li>
+</ul>
+<h3>3. शुल्क और रॉयल्टी</h3>
+<ul>
+<li>हमारे रॉयल्टी-साझेदारी मॉडल में लेखकों से कोई शुल्क नहीं लिया जाता। कोई छिपा हुआ ख़र्च नहीं है।</li>
+<li>लेखकों को बिक्री की शुद्ध आय का वह हिस्सा मिलता है जो उनके अनुबंध में लिखा है, हर छह महीने बिक्री-विवरण के साथ।</li>
+<li>भविष्य में यदि कोई सशुल्क सेवा शुरू होती है, तो किसी भी भुगतान से पहले उसकी प्रकाशित मूल्य-सूची और लिखित अनुबंध होगा।</li>
+<li>अंकुरएक्स बुक्स हस्ताक्षरित अनुबंध के बाहर फ़ोन, व्हाट्सऐप या सोशल मीडिया पर कभी पैसे नहीं माँगेगा। यदि कोई हमारे नाम से ऐसा करे, तो कृपया हमें बताएँ।</li>
+</ul>
+<h3>4. सामग्री नीति</h3>
+<ul>
+<li>हम नक़ल की गई सामग्री, घृणा फैलाने या हिंसा को बढ़ावा देने वाली सामग्री, मानहानिकारक सामग्री, अश्लील सामग्री, या भारत में ग़ैरक़ानूनी कोई भी अन्य सामग्री प्रकाशित नहीं करते।</li>
+<li>पुस्तक में लिखे विचार लेखक के अपने हैं। ज़रूरी नहीं कि वे अंकुरएक्स बुक्स के विचार हों।</li>
+<li>हम प्रकाशित सामग्री की जाँच करते हैं, लेकिन रचना की मौलिकता और सटीकता की ज़िम्मेदारी लेखक की है।</li>
+<li>यदि आपको लगता है कि हमारी प्रकाशित किसी पुस्तक से आपके कॉपीराइट या किसी अन्य अधिकार का उल्लंघन होता है, तो विवरण के साथ हमें लिखें। हम जाँच करके 15 दिनों में उत्तर देंगे, और जाँच के दौरान बिक्री रोक सकते हैं।</li>
+</ul>
+<h3>5. हमारी पुस्तकें ख़रीदना</h3>
+<ul>
+<li>मुद्रित पुस्तकें माँग पर छपती हैं और हमारे मुद्रण और बिक्री सहयोगियों के माध्यम से बिकती हैं। इन ख़रीदों के ऑर्डर, भुगतान, डिलीवरी, वापसी और रिफ़ंड उसी प्लेटफ़ॉर्म की नीति के अनुसार होते हैं जहाँ से आप ख़रीदते हैं।</li>
+<li>ई-बुक ई-बुक स्टोरों के माध्यम से बिकती हैं और उन स्टोरों की अपनी नीतियों के अनुसार चलती हैं।</li>
+<li>क्षतिग्रस्त या ग़लत छपी प्रति के लिए उस प्लेटफ़ॉर्म से संपर्क करें जहाँ से आपने ख़रीदी है, और हमें भी बताएँ ताकि हम सहायता कर सकें।</li>
+</ul>
+<h3>6. गोपनीयता</h3>
+<ul>
+<li>हमें भेजी गई पांडुलिपियाँ और व्यक्तिगत जानकारी गोपनीय रखी जाती हैं। इनका उपयोग केवल पुस्तक की समीक्षा और प्रकाशन के लिए होता है, और हमारे संपादकीय तथा मुद्रण सहयोगियों के अलावा किसी से साझा नहीं की जातीं।</li>
+<li>लेखक की बैंक और कर संबंधी जानकारी का उपयोग केवल रॉयल्टी भुगतान के लिए होता है।</li>
+<li>जो पांडुलिपि हमने स्वीकार नहीं की है, उसे हटाने का अनुरोध आप कभी भी कर सकते हैं।</li>
+</ul>
+<h3>7. शिकायत और संपर्क</h3>
+<ul>
+<li>ईमेल: <a href="mailto:sahukk@gmail.com">sahukk@gmail.com</a> (अंकुरएक्स बुक्स)</li>
+<li>वेबसाइट: ankurx.in</li>
+<li>पता: अंकुरएक्स बुक्स, मुज़फ़्फ़रपुर, बिहार</li>
+<li>हम हर संदेश का उत्तर 7 कार्य-दिवसों के भीतर देने का प्रयास करते हैं।</li>
+</ul>
+<h3>8. क़ानून और बदलाव</h3>
+<ul>
+<li>ये नियम भारत के क़ानूनों के अधीन हैं, और मुज़फ़्फ़रपुर (बिहार) की अदालतों को क्षेत्राधिकार है।</li>
+<li>अंकुरएक्स बुक्स इन नियमों को अद्यतन कर सकता है। नवीनतम संस्करण की तिथि ऊपर दी गई है। बाद के बदलाव हस्ताक्षरित अनुबंधों पर तब तक लागू नहीं होते जब तक दोनों पक्ष सहमत न हों।</li>
+</ul></div>
+<p class="dl"><a class="alt" href="/books/docs/AnkurX_Books_Rules_and_Policies.pdf" download>PDF (English + हिन्दी)</a></p>
+</article>
+
+<article class="doc" id="agreement">
+<div class="en-b">
+<h2>Author Publishing Agreement</h2>
+<p class="ver">Royalty-share agreement, Version 1.0, 22 December 2026. Signed electronically (Aadhaar eSign or another e-signature valid under the IT Act, 2000), so authors anywhere can sign without travelling.</p>
+<div class="keys">
+<div><b>Copyright</b><span>Stays with the author.</span></div>
+<div><b>Fees</b><span>None. AnkurX Books bears all publishing costs.</span></div>
+<div><b>Royalty</b><span>Share of net receipts as written in the Schedule (usually 70% to the author).</span></div>
+<div><b>Statements</b><span>Every six months, paid by bank transfer.</span></div>
+<div><b>Term</b><span>3 years from publication, then year to year; 90 days' notice to end.</span></div>
+<div><b>Your approval</b><span>Nothing is published without the author's approval of the final proof.</span></div>
+</div>
+<p class="dl"><a href="/books/docs/AnkurX_Books_Author_Agreement.pdf" download>Download agreement (PDF)</a><a class="alt" href="/books/docs/AnkurX_Books_Author_Agreement.docx" download>Word file</a></p>
+<details><summary>Read the full agreement</summary><h3>AnkurX Books — Author Publishing Agreement (Royalty-Share)</h3>
+<p class="ver">Version 1.0, 22 December 2026. This Agreement may be signed electronically (clause 15).</p>
+<p>This Agreement is made on ______________ (date) at Muzaffarpur, Bihar,</p>
+<p>BETWEEN</p>
+<p>AnkurX Books, a publishing imprint and proprietorship firm of Dr. K. K. Sahu, Udyam Registration No. UDYAM-BR-23-0139734, Muzaffarpur, Bihar, email <a href="mailto:sahukk@gmail.com">sahukk@gmail.com</a> (hereafter "the Publisher"),</p>
+<p>AND</p>
+<p>______________________________ (name of the Author), son/daughter of ______________________, resident of ______________________________ (hereafter "the Author"). Where there is more than one author, "the Author" means all of them together, and their share of royalty among themselves is as written in the Schedule.</p>
+<p>The Author has written the work described in the Schedule (hereafter "the Book"). The Author and the Publisher agree as follows.</p>
+<h3>1. Copyright</h3>
+<ul>
+<li>1.1 The copyright in the Book stays with the Author. Nothing in this Agreement transfers the copyright to the Publisher.</li>
+<li>1.2 The copyright notice in the Book will read: "© [Author's name], [year]".</li>
+</ul>
+<h3>2. Rights given to the Publisher</h3>
+<ul>
+<li>2.1 The Author gives the Publisher the exclusive right to publish, print and sell the Book, in the language and formats named in the Schedule (print and/or ebook), in all countries, for the Term in clause 11.</li>
+<li>2.2 Rights not named in the Schedule (for example translation into another language, audio book, film or stage) stay with the Author. The Publisher may use them only with a separate written agreement.</li>
+<li>2.3 The Publisher may sell the Book through print-on-demand services, ebook stores and online and offline sellers chosen by the Publisher, and may use the Book's cover, title and short extracts to promote it.</li>
+</ul>
+<h3>3. What the Publisher will do, at its own cost</h3>
+<ul>
+<li>3.1 Language and copy editing, proofreading, typesetting (page layout), cover design, ISBN, ebook conversion, and setting up print-on-demand and online sale.</li>
+<li>3.2 Promotion through the AnkurX channels (website ankurx.in, social media and WhatsApp channel).</li>
+<li>3.3 The Author pays no fee to the Publisher for these services under this Agreement.</li>
+</ul>
+<h3>4. What the Author will do</h3>
+<ul>
+<li>4.1 Deliver the complete manuscript in an editable file (Word or Google Doc), with all pictures, tables and permissions, by the date in the Schedule.</li>
+<li>4.2 Read and approve the final proof within 15 days of receiving it. The Book will not be published without the Author's written approval (email or WhatsApp message is enough).</li>
+<li>4.3 Help promote the Book, for example by sharing it with readers, colleagues and institutions.</li>
+</ul>
+<h3>5. Author's promises (warranties)</h3>
+<ul>
+<li>5.1 The Book is the Author's own original work and has not been copied from anyone else.</li>
+<li>5.2 The Book does not break anyone's copyright, is not defamatory, does not break any law of India, and does not reveal anyone's private information without consent.</li>
+<li>5.3 The Author has written permission for every picture, long quotation or other material taken from another source, and will give copies of these permissions to the Publisher.</li>
+<li>5.4 If any claim or legal case arises because one of these promises is untrue, the Author will be responsible for it and will make good the Publisher's loss.</li>
+</ul>
+<h3>6. Editing and final approval</h3>
+<ul>
+<li>6.1 The Publisher may correct language, spelling and format and suggest changes. Changes in meaning or content will be made only with the Author's agreement.</li>
+<li>6.2 The Publisher may refuse to publish, or may stop selling, material that it reasonably believes is unlawful or harmful. In that case it will explain the reason to the Author in writing.</li>
+</ul>
+<h3>7. Price</h3>
+<ul>
+<li>7.1 The Publisher will fix the price (MRP) of each format after talking to the Author, keeping printing cost and the market in mind.</li>
+</ul>
+<h3>8. Royalty</h3>
+<ul>
+<li>8.1 "Net receipts" means the money the Publisher actually receives from each sale, after the printing cost and the fees or commission of the store or platform have been taken out.</li>
+<li>8.2 The Author will receive the percentage of net receipts written in the Schedule (suggested: 70% to the Author, 30% to the Publisher).</li>
+<li>8.3 No royalty is paid on copies given free for review, promotion, legal deposit with libraries, or on copies bought by the Author.</li>
+</ul>
+<h3>9. Statements and payment</h3>
+<ul>
+<li>9.1 The Publisher will send the Author a sales statement every six months: for January–June by 31 July, and for July–December by 31 January.</li>
+<li>9.2 Royalty will be paid by bank transfer with the statement. If the amount due is less than ₹500, it will be carried forward to the next statement.</li>
+<li>9.3 Tax deducted at source (TDS), if required by law, will be deducted and a certificate given.</li>
+<li>9.4 The Author may ask to see the sales reports of the platforms once a year.</li>
+</ul>
+<h3>10. Author's copies</h3>
+<ul>
+<li>10.1 The Publisher will give the Author 5 (five) free copies of the print edition, unless a different number is written in the Schedule.</li>
+<li>10.2 The Author may buy more copies at printing cost plus postage.</li>
+</ul>
+<h3>11. Term and ending the Agreement</h3>
+<ul>
+<li>11.1 This Agreement lasts for 3 (three) years from the date of first publication. After that it renews itself every year, unless either party gives 90 days' written notice to end it.</li>
+<li>11.2 Either party may end this Agreement at any time with 30 days' written notice if the other party breaks it and does not correct the breach within those 30 days.</li>
+<li>11.3 If the Book is not published within 6 months of the Author's approval of the final proof, the Author may end this Agreement by written notice.</li>
+<li>11.4 When the Agreement ends: the Publisher will stop selling the Book within 60 days, pay all royalty due up to that date, and the rights in clause 2 go back to the Author. The ISBN belongs to the Publisher and cannot be used by the Author for another edition. The Author may receive the final print PDF of the text on request; cover artwork made by the Publisher stays with the Publisher.</li>
+</ul>
+<h3>12. New editions</h3>
+<ul>
+<li>12.1 Corrections may be made at any time with the Author's approval. A substantially changed new edition will need the Author's approval and a new ISBN, and this Agreement will apply to it unless the parties agree otherwise in writing.</li>
+</ul>
+<h3>13. Disputes</h3>
+<ul>
+<li>13.1 The parties will first try to settle any dispute by talking to each other in good faith, and then by mediation.</li>
+<li>13.2 This Agreement is governed by the laws of India. Courts at Muzaffarpur, Bihar alone will have jurisdiction.</li>
+</ul>
+<h3>14. General</h3>
+<ul>
+<li>14.1 This Agreement, with its Schedule, is the full agreement between the parties. Any change must be in writing and signed by both (an electronic signature or a confirming email from each party is enough).</li>
+<li>14.2 Notices may be given by registered post or by email to the addresses written below.</li>
+<li>14.3 This Agreement is made in Hindi and English. If there is a difference between the two, the English text will be followed.</li>
+</ul>
+<h3>15. Electronic signature</h3>
+<ul>
+<li>15.1 This Agreement may be signed electronically, by Aadhaar eSign or any other electronic signature recognised under the Information Technology Act, 2000. An electronically signed copy has the same legal force as a paper copy signed by hand.</li>
+<li>15.2 The parties may sign the same PDF one after the other, or sign separate identical copies; together these form one Agreement. The Publisher will email the fully signed PDF to the Author, and each party will keep it.</li>
+<li>15.3 Approvals and notices under this Agreement, including approval of the final proof, may be given by email or WhatsApp message from the contact details in the Schedule.</li>
+<li>15.4 Any stamp duty payable on this Agreement will be paid by the Publisher, by e-stamp where available, and the stamp certificate will be attached to the signed copy.</li>
+</ul>
+<h3>Schedule (book details)</h3>
+<ul>
+<li>Title of the Book: ______________________________</li>
+<li>Author(s): ______________________________</li>
+<li>Language: ______________ Formats: Paperback / Ebook / Hardback</li>
+<li>ISBN(s): ______________________________</li>
+<li>Date for delivery of final manuscript: ______________</li>
+<li>Royalty to Author: ____% of net receipts (Publisher: ____%)</li>
+<li>Share among co-authors (if more than one): ______________________________</li>
+<li>Free author copies: 5 (or: ____)</li>
+<li>Author's bank account for royalty: to be given separately in writing</li>
+<li>Author's email / phone: ______________________________</li>
+</ul>
+<h3>Signatures (electronic or by hand)</h3>
+<p>Signed electronically under clause 15. The signature certificate shows each party's name, date and time.</p>
+<p>For AnkurX Books (Publisher): Dr. K. K. Sahu, Proprietor. Signature: ______________________ Date and time: __________ Place: Muzaffarpur</p>
+<p>Author: Name: ______________________ Signature: ______________________ Date and time: __________ Place: __________</p>
+<p>Witnesses (needed only when signing on paper):</p>
+<p>Witness 1: ______________________ Name and address: ______________________</p>
+<p>Witness 2: ______________________ Name and address: ______________________</p></details>
+</div>
+<div class="hi-b" lang="hi">
+<h2>लेखक प्रकाशन अनुबंध</h2>
+<p class="ver">रॉयल्टी-साझेदारी अनुबंध, संस्करण 1.0, 22 दिसंबर 2026। इलेक्ट्रॉनिक हस्ताक्षर (आधार ई-साइन या सूचना प्रौद्योगिकी अधिनियम, 2000 के अंतर्गत मान्य कोई ई-हस्ताक्षर) से, ताकि लेखक कहीं से भी बिना यात्रा किए हस्ताक्षर कर सकें।</p>
+<div class="keys">
+<div><b>कॉपीराइट</b><span>लेखक के पास ही रहता है।</span></div>
+<div><b>शुल्क</b><span>कोई नहीं। प्रकाशन का सारा ख़र्च अंकुरएक्स बुक्स उठाता है।</span></div>
+<div><b>रॉयल्टी</b><span>अनुसूची में लिखे अनुसार शुद्ध प्राप्ति का हिस्सा (सामान्यतः 70% लेखक को)।</span></div>
+<div><b>बिक्री-विवरण</b><span>हर छह महीने, बैंक ट्रांसफ़र से भुगतान।</span></div>
+<div><b>अवधि</b><span>प्रकाशन से 3 वर्ष, फिर हर वर्ष आगे; समाप्ति के लिए 90 दिन का नोटिस।</span></div>
+<div><b>आपकी स्वीकृति</b><span>अंतिम प्रूफ़ पर लेखक की स्वीकृति के बिना कुछ भी प्रकाशित नहीं होता।</span></div>
+</div>
+<p class="dl"><a href="/books/docs/AnkurX_Books_Author_Agreement.pdf" download>अनुबंध डाउनलोड करें (PDF)</a><a class="alt" href="/books/docs/AnkurX_Books_Author_Agreement.docx" download>वर्ड फ़ाइल</a></p>
+<details><summary>पूरा अनुबंध पढ़ें</summary><h3>अंकुरएक्स बुक्स — लेखक प्रकाशन अनुबंध (रॉयल्टी-साझेदारी)</h3>
+<p class="ver">संस्करण 1.0, 22 दिसंबर 2026। इस अनुबंध पर इलेक्ट्रॉनिक हस्ताक्षर किए जा सकते हैं (धारा 15)।</p>
+<p>यह अनुबंध दिनांक ______________ को मुज़फ़्फ़रपुर, बिहार में किया गया,</p>
+<p>एक पक्ष:</p>
+<p>अंकुरएक्स बुक्स (AnkurX Books), डॉ. के. के. साहु की प्रोप्राइटरशिप फ़र्म एवं प्रकाशन इकाई, उद्यम पंजीकरण संख्या UDYAM-BR-23-0139734, मुज़फ़्फ़रपुर, बिहार, ईमेल <a href="mailto:sahukk@gmail.com">sahukk@gmail.com</a> (आगे "प्रकाशक"),</p>
+<p>दूसरा पक्ष:</p>
+<p>______________________________ (लेखक का नाम), पुत्र/पुत्री ______________________, निवासी ______________________________ (आगे "लेखक")। एक से अधिक लेखक होने पर "लेखक" का अर्थ सभी लेखक मिलकर है, और उनके बीच रॉयल्टी का बँटवारा अनुसूची में लिखे अनुसार होगा।</p>
+<p>लेखक ने अनुसूची में वर्णित रचना लिखी है (आगे "पुस्तक")। लेखक और प्रकाशक निम्नलिखित बातों पर सहमत हैं।</p>
+<h3>1. कॉपीराइट</h3>
+<ul>
+<li>1.1 पुस्तक का कॉपीराइट लेखक के पास ही रहेगा। इस अनुबंध से कॉपीराइट प्रकाशक को हस्तांतरित नहीं होता।</li>
+<li>1.2 पुस्तक में कॉपीराइट सूचना इस प्रकार होगी: "© [लेखक का नाम], [वर्ष]"।</li>
+</ul>
+<h3>2. प्रकाशक को दिए गए अधिकार</h3>
+<ul>
+<li>2.1 लेखक प्रकाशक को अनुसूची में लिखी भाषा और रूपों (मुद्रित और/या ई-बुक) में पुस्तक को प्रकाशित करने, छापने और बेचने का अनन्य अधिकार, सभी देशों के लिए, धारा 11 में लिखी अवधि तक देता है।</li>
+<li>2.2 जो अधिकार अनुसूची में नहीं लिखे हैं (जैसे दूसरी भाषा में अनुवाद, ऑडियो बुक, फ़िल्म या नाटक), वे लेखक के पास रहेंगे। प्रकाशक उनका उपयोग केवल अलग लिखित अनुबंध से कर सकेगा।</li>
+<li>2.3 प्रकाशक अपनी पसंद की प्रिंट-ऑन-डिमांड सेवाओं, ई-बुक स्टोरों और ऑनलाइन तथा ऑफ़लाइन विक्रेताओं के माध्यम से पुस्तक बेच सकेगा, और प्रचार के लिए पुस्तक के कवर, शीर्षक और छोटे अंशों का उपयोग कर सकेगा।</li>
+</ul>
+<h3>3. प्रकाशक अपने ख़र्च पर क्या करेगा</h3>
+<ul>
+<li>3.1 भाषा-संपादन, प्रूफ़-रीडिंग, टाइपसेटिंग (पृष्ठ-सज्जा), कवर डिज़ाइन, ISBN, ई-बुक रूपांतरण, और प्रिंट-ऑन-डिमांड तथा ऑनलाइन बिक्री की व्यवस्था।</li>
+<li>3.2 अंकुरएक्स के माध्यमों (वेबसाइट ankurx.in, सोशल मीडिया और व्हाट्सऐप चैनल) से प्रचार।</li>
+<li>3.3 इस अनुबंध के अंतर्गत इन सेवाओं के लिए लेखक प्रकाशक को कोई शुल्क नहीं देगा।</li>
+</ul>
+<h3>4. लेखक क्या करेगा</h3>
+<ul>
+<li>4.1 अनुसूची में लिखी तिथि तक संपूर्ण पांडुलिपि संपादन-योग्य फ़ाइल (वर्ड या गूगल डॉक) में, सभी चित्रों, तालिकाओं और अनुमतियों सहित, सौंपेगा।</li>
+<li>4.2 अंतिम प्रूफ़ मिलने के 15 दिनों के भीतर उसे पढ़कर स्वीकृति देगा। लेखक की लिखित स्वीकृति (ईमेल या व्हाट्सऐप संदेश पर्याप्त है) के बिना पुस्तक प्रकाशित नहीं होगी।</li>
+<li>4.3 पुस्तक के प्रचार में सहयोग करेगा, जैसे पाठकों, सहकर्मियों और संस्थाओं तक पहुँचाना।</li>
+</ul>
+<h3>5. लेखक के आश्वासन</h3>
+<ul>
+<li>5.1 पुस्तक लेखक की अपनी मौलिक रचना है और किसी अन्य से नक़ल नहीं की गई है।</li>
+<li>5.2 पुस्तक किसी के कॉपीराइट का उल्लंघन नहीं करती, मानहानिकारक नहीं है, भारत के किसी क़ानून का उल्लंघन नहीं करती, और किसी की निजी जानकारी उसकी सहमति के बिना प्रकट नहीं करती।</li>
+<li>5.3 किसी अन्य स्रोत से लिए गए हर चित्र, लंबे उद्धरण या अन्य सामग्री के लिए लेखक के पास लिखित अनुमति है, और वह इन अनुमतियों की प्रतियाँ प्रकाशक को देगा।</li>
+<li>5.4 यदि इनमें से कोई आश्वासन असत्य होने के कारण कोई दावा या क़ानूनी मामला उठता है, तो उसकी ज़िम्मेदारी लेखक की होगी और वह प्रकाशक की हानि की भरपाई करेगा।</li>
+</ul>
+<h3>6. संपादन और अंतिम स्वीकृति</h3>
+<ul>
+<li>6.1 प्रकाशक भाषा, वर्तनी और प्रारूप सुधार सकता है और बदलाव सुझा सकता है। अर्थ या विषय-वस्तु में बदलाव केवल लेखक की सहमति से होगा।</li>
+<li>6.2 जिस सामग्री को प्रकाशक उचित आधार पर ग़ैरक़ानूनी या हानिकारक मानता है, उसे प्रकाशित करने से वह मना कर सकता है या उसकी बिक्री रोक सकता है। ऐसी स्थिति में वह लेखक को लिखित रूप में कारण बताएगा।</li>
+</ul>
+<h3>7. मूल्य</h3>
+<ul>
+<li>7.1 प्रकाशक लेखक से बात करके, छपाई के ख़र्च और बाज़ार को ध्यान में रखते हुए, हर रूप का मूल्य (MRP) तय करेगा।</li>
+</ul>
+<h3>8. रॉयल्टी</h3>
+<ul>
+<li>8.1 "शुद्ध प्राप्ति" का अर्थ है हर बिक्री से प्रकाशक को वास्तव में मिली राशि, छपाई का ख़र्च और स्टोर या प्लेटफ़ॉर्म का शुल्क या कमीशन घटाने के बाद।</li>
+<li>8.2 लेखक को शुद्ध प्राप्ति का वह प्रतिशत मिलेगा जो अनुसूची में लिखा है (सुझाव: 70% लेखक, 30% प्रकाशक)।</li>
+<li>8.3 समीक्षा, प्रचार या पुस्तकालयों में क़ानूनी जमा के लिए मुफ़्त दी गई प्रतियों पर, और लेखक द्वारा ख़रीदी गई प्रतियों पर कोई रॉयल्टी नहीं होगी।</li>
+</ul>
+<h3>9. विवरण और भुगतान</h3>
+<ul>
+<li>9.1 प्रकाशक लेखक को हर छह महीने बिक्री का विवरण भेजेगा: जनवरी–जून का 31 जुलाई तक, और जुलाई–दिसंबर का 31 जनवरी तक।</li>
+<li>9.2 रॉयल्टी का भुगतान विवरण के साथ बैंक ट्रांसफ़र से होगा। देय राशि ₹500 से कम होने पर उसे अगले विवरण में जोड़ दिया जाएगा।</li>
+<li>9.3 क़ानून के अनुसार आवश्यक होने पर स्रोत पर कर (TDS) काटा जाएगा और उसका प्रमाणपत्र दिया जाएगा।</li>
+<li>9.4 लेखक वर्ष में एक बार प्लेटफ़ॉर्मों की बिक्री रिपोर्ट देखने का अनुरोध कर सकता है।</li>
+</ul>
+<h3>10. लेखक की प्रतियाँ</h3>
+<ul>
+<li>10.1 प्रकाशक लेखक को मुद्रित संस्करण की 5 (पाँच) प्रतियाँ मुफ़्त देगा, जब तक अनुसूची में कोई दूसरी संख्या न लिखी हो।</li>
+<li>10.2 लेखक इससे अधिक प्रतियाँ छपाई के ख़र्च और डाक-ख़र्च पर ख़रीद सकता है।</li>
+</ul>
+<h3>11. अवधि और अनुबंध की समाप्ति</h3>
+<ul>
+<li>11.1 यह अनुबंध पहले प्रकाशन की तिथि से 3 (तीन) वर्ष तक रहेगा। उसके बाद यह हर वर्ष अपने आप आगे बढ़ेगा, जब तक कोई पक्ष 90 दिनों का लिखित नोटिस देकर इसे समाप्त न करे।</li>
+<li>11.2 यदि एक पक्ष अनुबंध का उल्लंघन करता है और 30 दिनों में उसे ठीक नहीं करता, तो दूसरा पक्ष 30 दिनों का लिखित नोटिस देकर किसी भी समय अनुबंध समाप्त कर सकता है।</li>
+<li>11.3 यदि अंतिम प्रूफ़ की लेखक की स्वीकृति के 6 महीनों के भीतर पुस्तक प्रकाशित नहीं होती, तो लेखक लिखित नोटिस देकर अनुबंध समाप्त कर सकता है।</li>
+<li>11.4 अनुबंध समाप्त होने पर: प्रकाशक 60 दिनों के भीतर पुस्तक की बिक्री बंद करेगा, उस तिथि तक की सारी देय रॉयल्टी चुकाएगा, और धारा 2 के अधिकार लेखक को वापस मिल जाएँगे। ISBN प्रकाशक का है और लेखक उसे किसी दूसरे संस्करण के लिए उपयोग नहीं कर सकेगा। अनुरोध पर लेखक को पाठ की अंतिम प्रिंट PDF दी जा सकती है; प्रकाशक द्वारा बनाया गया कवर प्रकाशक का ही रहेगा।</li>
+</ul>
+<h3>12. नए संस्करण</h3>
+<ul>
+<li>12.1 लेखक की स्वीकृति से किसी भी समय सुधार किए जा सकते हैं। काफ़ी बदले हुए नए संस्करण के लिए लेखक की स्वीकृति और नया ISBN आवश्यक होगा, और जब तक दोनों पक्ष लिखित रूप में कुछ और तय न करें, यही अनुबंध उस पर भी लागू होगा।</li>
+</ul>
+<h3>13. विवाद</h3>
+<ul>
+<li>13.1 किसी भी विवाद को दोनों पक्ष पहले आपसी बातचीत से सद्भाव के साथ, और फिर मध्यस्थता से सुलझाने का प्रयास करेंगे।</li>
+<li>13.2 यह अनुबंध भारत के क़ानूनों के अधीन है। केवल मुज़फ़्फ़रपुर, बिहार की अदालतों को क्षेत्राधिकार होगा।</li>
+</ul>
+<h3>14. सामान्य</h3>
+<ul>
+<li>14.1 यह अनुबंध, अपनी अनुसूची सहित, दोनों पक्षों के बीच पूरा समझौता है। कोई भी बदलाव लिखित रूप में और दोनों के हस्ताक्षर से ही होगा (इलेक्ट्रॉनिक हस्ताक्षर या दोनों पक्षों का पुष्टि-ईमेल पर्याप्त है)।</li>
+<li>14.2 सूचनाएँ नीचे लिखे पतों पर रजिस्टर्ड डाक या ईमेल से दी जा सकती हैं।</li>
+<li>14.3 यह अनुबंध हिंदी और अंग्रेज़ी में बनाया गया है। दोनों में अंतर होने पर अंग्रेज़ी पाठ मान्य होगा।</li>
+</ul>
+<h3>15. इलेक्ट्रॉनिक हस्ताक्षर</h3>
+<ul>
+<li>15.1 इस अनुबंध पर आधार ई-साइन (Aadhaar eSign) या सूचना प्रौद्योगिकी अधिनियम, 2000 के अंतर्गत मान्य किसी अन्य इलेक्ट्रॉनिक हस्ताक्षर से हस्ताक्षर किए जा सकते हैं। इलेक्ट्रॉनिक रूप से हस्ताक्षरित प्रति की वही क़ानूनी मान्यता है जो हाथ से हस्ताक्षरित काग़ज़ी प्रति की।</li>
+<li>15.2 दोनों पक्ष एक ही PDF पर एक के बाद एक, या अलग-अलग एक जैसी प्रतियों पर हस्ताक्षर कर सकते हैं; ये सब मिलकर एक ही अनुबंध हैं। प्रकाशक पूर्ण हस्ताक्षरित PDF लेखक को ईमेल करेगा, और दोनों पक्ष उसे सुरक्षित रखेंगे।</li>
+<li>15.3 इस अनुबंध के अंतर्गत स्वीकृतियाँ और सूचनाएँ, अंतिम प्रूफ़ की स्वीकृति सहित, अनुसूची में दिए संपर्क से ईमेल या व्हाट्सऐप संदेश द्वारा दी जा सकती हैं।</li>
+<li>15.4 इस अनुबंध पर देय स्टांप शुल्क, यदि कोई हो, प्रकाशक देगा, जहाँ संभव हो ई-स्टांप द्वारा, और स्टांप प्रमाणपत्र हस्ताक्षरित प्रति के साथ लगाया जाएगा।</li>
+</ul>
+<h3>अनुसूची (पुस्तक का विवरण)</h3>
+<ul>
+<li>पुस्तक का शीर्षक: ______________________________</li>
+<li>लेखक: ______________________________</li>
+<li>भाषा: ______________ रूप: पेपरबैक / ई-बुक / हार्डबैक</li>
+<li>ISBN: ______________________________</li>
+<li>अंतिम पांडुलिपि सौंपने की तिथि: ______________</li>
+<li>लेखक की रॉयल्टी: शुद्ध प्राप्ति का ____% (प्रकाशक: ____%)</li>
+<li>सह-लेखकों के बीच बँटवारा (यदि एक से अधिक हों): ______________________________</li>
+<li>लेखक की मुफ़्त प्रतियाँ: 5 (या: ____)</li>
+<li>रॉयल्टी के लिए लेखक का बैंक खाता: अलग से लिखित रूप में दिया जाएगा</li>
+<li>लेखक का ईमेल / फ़ोन: ______________________________</li>
+</ul>
+<h3>हस्ताक्षर (इलेक्ट्रॉनिक या हाथ से)</h3>
+<p>धारा 15 के अनुसार इलेक्ट्रॉनिक रूप से हस्ताक्षरित। हस्ताक्षर प्रमाणपत्र में हर पक्ष का नाम, दिनांक और समय दर्ज होता है।</p>
+<p>अंकुरएक्स बुक्स (प्रकाशक) की ओर से: डॉ. के. के. साहु, प्रोप्राइटर। हस्ताक्षर: ______________________ दिनांक और समय: __________ स्थान: मुज़फ़्फ़रपुर</p>
+<p>लेखक: नाम: ______________________ हस्ताक्षर: ______________________ दिनांक और समय: __________ स्थान: __________</p>
+<p>गवाह (केवल काग़ज़ पर हस्ताक्षर करने पर आवश्यक):</p>
+<p>गवाह 1: ______________________ नाम और पता: ______________________</p>
+<p>गवाह 2: ______________________ नाम और पता: ______________________</p></details>
+</div>
+</article>
+</div></main>
+<script>
+(function(){
+  document.documentElement.classList.remove("nojs");
+  var bs=document.querySelectorAll(".lang button");
+  function set(l){document.body.classList.toggle("hi",l==="hi");document.documentElement.lang=l;
+    bs.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});try{localStorage.setItem("abl",l)}catch(e){}}
+  bs.forEach(function(b){b.addEventListener("click",function(){set(b.dataset.l)})});
+  var l=null;try{l=localStorage.getItem("abl")}catch(e){}
+  if(location.hash.indexOf("hi")>-1||/[?&]lang=hi/.test(location.search))l="hi";
+  set(l==="hi"?"hi":"en");
+})();
+</script>
+<footer class="wrap">
+  <div class="foot">
+    <div><b>AnkurX™</b> · खबर भी, समझ भी<br>ankurx.in · मुज़फ़्फ़रपुर, बिहार<br>संपादक: के. के. साहु · <a href="mailto:sahukk@gmail.com">sahukk@gmail.com</a> · <a href="/#about">शिकायत</a></div>
+    <div><span id="upd"></span><br>© 2026 AnkurX</div>
+  </div>
+  <p class="tmnote">AnkurX™ is a trademark of Krishna Kumar Sahu (trading as AnkurX Books). Trade Mark Application No. 8142862, class 41 (pending).</p>
+  <nav class="social" aria-label="AnkurX सोशल मीडिया">
+    <span>हमें फ़ॉलो करें:</span>
+    <a href="https://whatsapp.com/channel/0029Vb8imRhJkK744kJ5M90v" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.facebook.com/ankurx.in" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.youtube.com/@ankurx_in" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/ankurx.in" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://x.com/ankurx_in" target="_blank" rel="noopener">X</a>
+    <a href="https://www.linkedin.com/company/ankurx" target="_blank" rel="noopener">LinkedIn</a>
+  </nav>
+</footer>
+  <button id="appfoot" class="appfoot" type="button" hidden>📲 AnkurX ऐप फ़ोन में जोड़ें</button>
+  <div id="appbar" class="appbar" hidden role="dialog" aria-label="AnkurX ऐप"><img src="/app/icon-192.png" alt=""><span><b>AnkurX ऐप</b> फ़ोन में जोड़ें: एक टैप में खुलेगा, और पढ़े हुए लेख बिना इंटरनेट भी</span><button id="appadd" class="add" type="button">जोड़ें</button><button id="appx" class="x" type="button" aria-label="बंद करें">✕</button></div>
+  <script>
+  (function(){
+    if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}
+    var dp=null,bar=document.getElementById("appbar"),foot=document.getElementById("appfoot");
+    function inApp(){return matchMedia("(display-mode: standalone)").matches||navigator.standalone}
+    function ask(){if(!dp)return;dp.prompt();dp.userChoice.then(function(){bar.hidden=true;foot.hidden=true;dp=null})}
+    addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;if(inApp())return;foot.hidden=false;
+      var t=+localStorage.getItem("appx")||0;if(Date.now()-t>7*864e5)bar.hidden=false});
+    document.getElementById("appadd").addEventListener("click",ask);foot.addEventListener("click",ask);
+    document.getElementById("appx").addEventListener("click",function(){bar.hidden=true;try{localStorage.setItem("appx",Date.now())}catch(e){}});
+    addEventListener("appinstalled",function(){bar.hidden=true;foot.hidden=true;dp=null});
+  })();
+  </script>
+</body>
+</html>
