@@ -57,16 +57,6 @@ nav{display:flex;gap:4px;flex-wrap:wrap}
 nav a{color:var(--ink2);text-decoration:none;padding:5px 12px;border-radius:999px;font-weight:500;font-size:.95rem}
 nav a:hover{background:var(--leaf-soft);color:var(--ink)}
 nav a[aria-current="page"]{background:var(--ink);color:var(--ground)}
-nav .dd{position:relative}
-nav .dd summary{list-style:none;cursor:pointer;color:var(--ink2);padding:5px 12px;border-radius:999px;font-weight:500;font-size:.95rem}
-nav .dd summary::-webkit-details-marker{display:none}
-nav .dd summary::after{content:"▾";margin-left:5px;font-size:.8em}
-nav .dd summary:hover,nav .dd[open] summary{background:var(--leaf-soft);color:var(--ink)}
-nav .dd summary[aria-current="page"]{background:var(--ink);color:var(--ground)}
-nav .ddm{position:absolute;right:0;top:calc(100% + 6px);min-width:230px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.18);padding:6px;display:grid;gap:2px;z-index:20}
-nav .ddm a{border-radius:8px;padding:9px 12px;font-size:.95rem}
-@media (max-width:820px){nav .dd{position:static}nav .ddm{left:16px;right:16px;top:100%}nav .ddm a{padding:11px 12px;font-size:1rem}}
-@media (max-width:520px){nav .dd summary{padding:4px 9px;font-size:.88rem}}
 
 .hero{padding-block:38px 26px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
 .hero > *{min-width:0}
@@ -316,6 +306,16 @@ h2.sec{font-family:var(--brand);font-size:1.3rem;margin:34px 0 8px}
 .appfoot{display:block;margin:10px auto 20px;font:inherit;cursor:pointer;background:none;border:1px solid #1E7F47;color:#1E7F47;border-radius:8px;padding:2px 10px}
 [hidden]{display:none!important}
 </style>
+<style id="books-nav">
+.blogo-t{font-family:var(--brand);font-weight:800;font-size:1.4rem;letter-spacing:-.02em;line-height:1}
+.blogo-t b{color:var(--x)}.blogo-t i{font-style:normal;color:var(--leaf)}
+nav.bnav{gap:6px}
+nav.bnav a{border:1px solid var(--line);background:var(--paper);color:var(--ink);font-weight:700;font-size:.92rem;padding:5px 13px}
+nav.bnav a:hover{border-color:var(--leaf)}
+nav.bnav a[aria-current="page"]{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+nav.bnav a.home{background:transparent;border-color:var(--leaf);color:var(--leaf)}
+@media (max-width:520px){nav.bnav a{padding:5px 11px;font-size:.88rem}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -332,19 +332,15 @@ h2.sec{font-family:var(--brand);font-size:1.3rem;margin:34px 0 8px}
 <div class="band" aria-hidden="true"></div>
 <header>
   <div class="wrap top">
-    <a class="logo" href="/" aria-label="AnkurX मुखपृष्ठ"><svg aria-hidden="true"><use href="/#sprout"/></svg><span class="word">Ankur<b>X</b><sup class="tm">™</sup></span></a>
-    <nav aria-label="मुख्य">
-      <a href="/" data-nav="home">आज</a>
-      <a href="/#archive" data-nav="archive">पुराने बुलेटिन</a>
-      <a href="/#avsar" data-nav="avsar">अवसर</a>
-      <a href="/lekh/" data-nav="lekh">लेख</a>
-      <a href="/veda/" data-nav="veda">वेद</a>
-      <a href="/anokhi/" data-nav="anokhi">अनोखी दुनिया</a>
-      <details class="dd"><summary data-nav="books" aria-current="page">Books</summary><div class="ddm" lang="en"><a href="/books/">All Books</a><a href="/books/authors/#guidelines">Guidelines for Authors</a><a href="/books/authors/#rules">Rules and Policies</a><a href="/books/authors/#agreement">Author Agreement</a></div></details>
-      <a href="/#about" data-nav="about">हमारे बारे में</a>
+    <a class="logo" href="/books/" aria-label="AnkurX Books home"><svg aria-hidden="true"><use href="#sprout"/></svg><span class="blogo-t">Ankur<b>X</b> <i>Books</i></span></a>
+    <nav class="bnav" aria-label="AnkurX Books">
+      <a href="/books/" aria-current="page">Books Home</a>
+      <a href="/books/guidelines/">Guidelines for Authors</a>
+      <a href="/books/rules/">Rules and Policies</a>
+      <a href="/books/agreement/">Author Agreement</a>
+      <a class="home" href="/">← AnkurX Home</a>
     </nav>
   </div>
-<script>(function(){var d=document.querySelector("nav .dd");if(!d)return;document.addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest(".ddm a"))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus()}})})()</script>
 </header>
 <main><div class="wrap">
 <section class="bhero">
@@ -389,9 +385,9 @@ h2.sec{font-family:var(--brand);font-size:1.3rem;margin:34px 0 8px}
 <p>Have a manuscript? AnkurX Books publishes with no fee to the author: you keep the copyright and share the income from every sale. The agreement can be signed electronically from anywhere.</p>
 <p class="hi">पांडुलिपि तैयार है? अंकुरएक्स बुक्स से प्रकाशन निःशुल्क है: कॉपीराइट आपका, और हर बिक्री की आय में आपकी साझेदारी।</p>
 <div class="also">
-  <div><b>Guidelines for Authors</b><small>What we publish, how to send your manuscript, and the steps to publication. · लेखकों के लिए दिशानिर्देश</small><p class="buys"><a class="buy" href="/books/authors/#guidelines">Read</a></p></div>
-  <div><b>Rules and Policies</b><small>Selection, fees, content, privacy and complaints. · नियम और नीतियाँ</small><p class="buys"><a class="buy" href="/books/authors/#rules">Read</a></p></div>
-  <div><b>Author Agreement</b><small>Royalty-share agreement, English and Hindi, signed by e-signature. · लेखक अनुबंध</small><p class="buys"><a class="buy" href="/books/authors/#agreement">Read</a><a class="buy alt" href="/books/docs/AnkurX_Books_Author_Agreement.pdf" download>PDF</a></p></div>
+  <div><b>Guidelines for Authors</b><small>What we publish, how to send your manuscript, and the steps to publication. · लेखकों के लिए दिशानिर्देश</small><p class="buys"><a class="buy" href="/books/guidelines/">Read</a></p></div>
+  <div><b>Rules and Policies</b><small>Selection, fees, content, privacy and complaints. · नियम और नीतियाँ</small><p class="buys"><a class="buy" href="/books/rules/">Read</a></p></div>
+  <div><b>Author Agreement</b><small>Royalty-share agreement, English and Hindi, signed by e-signature. · लेखक अनुबंध</small><p class="buys"><a class="buy" href="/books/agreement/">Read</a><a class="buy alt" href="/books/docs/AnkurX_Books_Author_Agreement.pdf" download>PDF</a></p></div>
 </div>
 
 <h2 class="sec">About the publisher</h2>
@@ -399,7 +395,7 @@ h2.sec{font-family:var(--brand);font-size:1.3rem;margin:34px 0 8px}
 </div></main>
 <footer class="wrap">
   <div class="foot">
-    <div><b>AnkurX™</b> · खबर भी, समझ भी<br>ankurx.in · मुज़फ़्फ़रपुर, बिहार<br>संपादक: के. के. साहु · <a href="mailto:sahukk@gmail.com">sahukk@gmail.com</a> · <a href="/#about">शिकायत</a></div>
+    <div><b>AnkurX Books™</b> · the book section of <a href="/">AnkurX™</a><br>ankurx.in · मुज़फ़्फ़रपुर, बिहार<br>संपादक: के. के. साहु · <a href="mailto:sahukk@gmail.com">sahukk@gmail.com</a> · <a href="/#about">शिकायत</a></div>
     <div><span id="upd"></span><br>© 2026 AnkurX</div>
   </div>
   <p class="tmnote">AnkurX™ is a trademark of Krishna Kumar Sahu (trading as AnkurX Books). Trade Mark Application No. 8142862, class 41 (pending).</p>
