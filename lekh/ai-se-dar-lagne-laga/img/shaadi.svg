@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <title>AI रोबोटों की वर्चुअल शादी: मंडप के नीचे दूल्हा-दुल्हन बने दो रोबोट, बीच में नन्हा रोबोट "बेटी", और किनारे लैपटॉप पर फ़ेल टेस्ट</title>
+  <rect width="640" height="360" fill="#1b1f4b"/>
+  <g fill="#ffffff" opacity=".7">
+    <circle cx="60" cy="40" r="1.6"/><circle cx="210" cy="22" r="1.4"/><circle cx="420" cy="30" r="1.6"/>
+    <circle cx="560" cy="50" r="1.4"/><circle cx="600" cy="120" r="1.2"/><circle cx="30" cy="130" r="1.3"/>
+  </g>
+  <path d="M0 18 Q160 62 320 18 T640 18" fill="none" stroke="#c2285f" stroke-width="2"/>
+  <g fill="#f5a623">
+    <circle cx="40" cy="31" r="6"/><circle cx="100" cy="43" r="6"/><circle cx="160" cy="49" r="6"/>
+    <circle cx="220" cy="44" r="6"/><circle cx="280" cy="31" r="6"/><circle cx="360" cy="31" r="6"/>
+    <circle cx="420" cy="44" r="6"/><circle cx="480" cy="49" r="6"/><circle cx="540" cy="43" r="6"/>
+    <circle cx="600" cy="31" r="6"/>
+  </g>
+  <rect x="136" y="92" width="10" height="208" fill="#f5a623"/>
+  <rect x="494" y="92" width="10" height="208" fill="#f5a623"/>
+  <polygon points="116,96 320,52 524,96" fill="#c2285f"/>
+  <g fill="#f5a623">
+    <circle cx="140" cy="106" r="7"/><circle cx="180" cy="104" r="7"/><circle cx="220" cy="102" r="7"/>
+    <circle cx="260" cy="100" r="7"/><circle cx="300" cy="99" r="7"/><circle cx="340" cy="99" r="7"/>
+    <circle cx="380" cy="100" r="7"/><circle cx="420" cy="102" r="7"/><circle cx="460" cy="104" r="7"/>
+    <circle cx="500" cy="106" r="7"/>
+  </g>
+  <rect y="300" width="640" height="60" fill="#2a2f6b"/>
+  <polygon points="250,300 390,300 440,360 200,360" fill="#c2285f"/>
+  <g>
+    <line x1="263" y1="150" x2="263" y2="136" stroke="#c9cdff" stroke-width="3"/>
+    <circle cx="263" cy="133" r="5" fill="#f5a623"/>
+    <ellipse cx="263" cy="160" rx="26" ry="11" fill="#f5a623"/>
+    <rect x="241" y="160" width="44" height="42" rx="10" fill="#c7ceff"/>
+    <circle cx="254" cy="180" r="5" fill="#1b1f4b"/><circle cx="272" cy="180" r="5" fill="#1b1f4b"/>
+    <rect x="247" y="204" width="32" height="14" rx="4" fill="#f5a623"/>
+    <rect x="238" y="212" width="50" height="78" rx="10" fill="#9aa5f8"/>
+    <ellipse cx="263" cy="224" rx="14" ry="9" fill="none" stroke="#f5a623" stroke-width="4" stroke-dasharray="3 3"/>
+    <rect x="244" y="290" width="14" height="12" rx="3" fill="#7f8ae8"/>
+    <rect x="268" y="290" width="14" height="12" rx="3" fill="#7f8ae8"/>
+  </g>
+  <g>
+    <line x1="377" y1="150" x2="377" y2="136" stroke="#c9cdff" stroke-width="3"/>
+    <circle cx="377" cy="133" r="5" fill="#ff7aa8"/>
+    <rect x="355" y="160" width="44" height="42" rx="10" fill="#c7ceff"/>
+    <circle cx="368" cy="180" r="5" fill="#1b1f4b"/><circle cx="386" cy="180" r="5" fill="#1b1f4b"/>
+    <circle cx="377" cy="170" r="2.5" fill="#c2285f"/>
+    <path d="M350 160 Q377 138 404 160 L410 214 L344 214 Z" fill="#c2285f" opacity=".55"/>
+    <rect x="352" y="212" width="50" height="78" rx="10" fill="#f27ba5"/>
+    <path d="M377 262 l-9 -9 a6 6 0 0 1 9 -8 a6 6 0 0 1 9 8 z" fill="#ffffff"/>
+    <rect x="358" y="290" width="14" height="12" rx="3" fill="#d6578a"/>
+    <rect x="382" y="290" width="14" height="12" rx="3" fill="#d6578a"/>
+  </g>
+  <g>
+    <rect x="308" y="252" width="26" height="34" rx="6" fill="#f5a623"/>
+    <rect x="309" y="230" width="24" height="22" rx="7" fill="#c7ceff"/>
+    <circle cx="316" cy="241" r="2.6" fill="#1b1f4b"/><circle cx="326" cy="241" r="2.6" fill="#1b1f4b"/>
+    <line x1="321" y1="230" x2="321" y2="222" stroke="#c9cdff" stroke-width="2"/>
+    <circle cx="321" cy="220" r="3" fill="#ff7aa8"/>
+    <rect x="312" y="286" width="9" height="14" rx="2" fill="#d99318"/>
+    <rect x="322" y="286" width="9" height="14" rx="2" fill="#d99318"/>
+  </g>
+  <g font-family="Mukta,'Noto Sans Devanagari','Kohinoor Devanagari','Nirmala UI',sans-serif" font-size="15" font-weight="600">
+    <rect x="150" y="122" width="150" height="30" rx="14" fill="#ffffff"/>
+    <polygon points="236,152 250,152 252,166" fill="#ffffff"/>
+    <text x="225" y="143" text-anchor="middle" fill="#1b1f4b">पहले शादी, फिर टेस्ट!</text>
+    <rect x="412" y="206" width="124" height="28" rx="13" fill="#ffffff"/>
+    <polygon points="412,224 412,214 400,222" fill="#ffffff"/>
+    <text x="474" y="225" text-anchor="middle" fill="#1b1f4b">कविता सुनोगे?</text>
+  </g>
+  <g>
+    <rect x="16" y="226" width="104" height="66" rx="6" fill="#0e1033" stroke="#7f8ae8" stroke-width="2"/>
+    <g font-family="'Courier New',monospace" font-size="11">
+      <text x="26" y="246" fill="#8bf0b0">chip.optimize()</text>
+      <text x="26" y="262" fill="#ff6b6b">tests: FAIL x12</text>
+      <text x="26" y="278" fill="#f5a623">TODO: baad mein</text>
+    </g>
+    <rect x="6" y="292" width="124" height="9" rx="4" fill="#7f8ae8"/>
+  </g>
+  <g fill="#f5a623" font-size="26" font-family="serif">
+    <text x="548" y="150">♪</text><text x="578" y="190">♫</text><text x="556" y="250">♪</text>
+  </g>
+</svg>
