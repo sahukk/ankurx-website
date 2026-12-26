@@ -2,7 +2,7 @@
  "id": "2026-12-26-am",
  "date": "2026-12-26",
  "slot": "am",
- "unreviewed": true,
+ "unreviewed": false,
  "items": [
   {
    "cat": "job",
@@ -59,14 +59,6 @@
    "source": "प्रभात खबर, 25 दिसंबर",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSk9TSTc5WFozdm5sbVZpNEZFTGc0a294Qmw4THA4WDJBbkotdTVNbTh2ckRhSmZlOWppLUNtZW5FMzVBWnVoVmh0UHdBRWlMQ0U5TUZaSWRvZHFnZFc4MW1xZUREX1VTQWZUdnBUeUFZbVlid3ZEclBzUm1OLTNhcmdwVEZIVnEzWEoxR1NuLW11R2l1LWxqUHdpWm1jekRHREptZ0JqTXZqaHFL0gGyAUFVX3lxTE1SU25GV2daQ3lSeW9kdjhrV2NCYl8wU3hvSkRHdGxXYTZJcHZYV01zUVlEMFlwcllVd25pZXR1dG5pUEFuOEVpaUMtTVQ5RF9LaDVZX0dmd1JmbjRwb0lFTVRhaXRVRk1wcFFtU0pGMm00bURhbEQtNlRONjJPUzRxWEdHeWI2LW04TDhmaGZCUWxqeGJVMWFxOVRLR3d6bFh2bGdaOW5uNE5yMG5EWGN6a3c?oc=5",
    "district": "मधुबनी"
-  },
-  {
-   "cat": "gen",
-   "head": "सीतामढ़ी में ठंड के कारण स्कूल 28 दिसंबर तक बंद, डीएम का आदेश",
-   "body": "सीतामढ़ी के डीएम के आदेश के अनुसार ठंड को देखते हुए जिले के स्कूलों में 28 दिसंबर तक छुट्टी रहेगी।",
-   "source": "जागरण, 25 दिसंबर",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcmZ5VWlucHg5ekEwb2hLcmd0OFYxaXR5WDZMaVlONFJFdWtYWm9YVWpraHJkUkJ2ZTBlY0ZmaGtGUmY2enRncnVXSHRCYlZRTmMwaTB3RWktUDVfZG1LZWlzVk1XWG1zejFtU1hQVnJPVWpWS2REVWx0bTJwMU9mOThYd1Rid3VlLU1Ea3diZS1TeEZXVllocXVIYmZKZXZWT1VhVDc1Smc4UThEamZKUmM5YlhZQQ?oc=5",
-   "district": "सीतामढ़ी"
   }
  ]
 }
