@@ -2,7 +2,7 @@
  "id": "2026-12-30-am",
  "date": "2026-12-30",
  "slot": "am",
- "unreviewed": true,
+ "unreviewed": false,
  "items": [
   {
    "cat": "job",
@@ -51,14 +51,6 @@
    "source": "दैनिक भास्कर, 29 दिसंबर",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU1p2c2lJcmRSdjFVTmZJWkNxNnFPXzJ6SV9IY0dRTkdSV2RiOVFsb3dNbnMwZXlYaTExVTl5R2pWbDNYX0t4cmxWVzBVZHFMR3dEeXZYSHdjdmNwaU9YLURZMG9sU3VIOUhndzZPV0Y2eEpDM1ppd1BSOTZTenVhS2FXNEI2ckhReVZOS2hvd3A0MGFnRUMzUjVWSWI2TkE5S1JWT3g3Y3pYOGs3X2J5US0zY1dBQ2RNZ0hJS2FSZF90QWo3dFp2d29MRk5lRzRKNUVxYWRhN0ZpdW1GUkZ1Z3NGNNIB6AFBVV95cUxPSUJ3NnM5aGFCeUgtdmpZZmVQS0hZbFlmRU5MSmxwalJxZWY1bkh1YlZUMVREQW9kb2p3bFk1dGJyX2VNQWJMdnBjWHkzbEZjVThIWXVkTjVOc20xMXdjbHR5d2JmV3A5aEtSMVR6bnRraFdXeWNMMWg3NG5HX193WV9yOW40OW1WUWR5djR2VnVzQ2EtX25QcDJqbGxOVDNzblJRVWtlc1hlNWVBeldGTlphVElpNWYzLXg0QzRwVFpVUmliSElpZ0V2NzY2NTNSSDBKejRsZFRyVGJRRkp6cXQ2WWVwN2g3?oc=5",
    "district": "उत्तर बिहार"
-  },
-  {
-   "cat": "gen",
-   "head": "समस्तीपुर-दरभंगा रेल की डबल लाइन तैयार",
-   "body": "प्रभात खबर के अनुसार समस्तीपुर और दरभंगा के बीच रेल की डबल लाइन तैयार हो गई है। यह बिहार में रेलवे की बदलती तस्वीर का हिस्सा बताया गया है।",
-   "source": "प्रभात खबर, 29 दिसंबर",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmQwZHhUdU9XdERxSEVpR2RlVl9LS0lESmc5ZDlYTjNEN2FGVU83RVZ5YXJLYkVMRlVZV2Q0Q3JuWFRUZ2RRaEpvUWpxMnNiekZqbDFHel9DM3ZSUDBvV3FfUy1oMVkxYkd4SlI4S0NvUTFMRG8ydVlsLVVzTGVDd0xVcGg2YklyZE1xTURkM1g0SmEyeXBaOXV6UkJiWlFKLUM2aWRnRdIBrAFBVV95cUxPNWlQbEd4QzU4NW93Y1ZYUU54dGpnRUxjY2lVNDNEVzNHNmxkaUE1TUkwTkFZOVRGWFF0MDNUd3NFSUNkQzh3eVg2bUgwLWpKTjFCY2trNUZNR0dvbDV2VHE3c3piZnd4dFotRDZUWko0Q3lwRlBRZ3lUWThScUJWWFV4S3R3ZVU4blhlaGp3X1JCcnRpbzkxSlE4ZWgzSkp0d2ZIcFlHbWtIaWlm?oc=5",
-   "district": "समस्तीपुर"
   },
   {
    "cat": "gen",
