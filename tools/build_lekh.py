@@ -10,6 +10,8 @@ import os, re, html
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARTICLES = [  # slug, title, date (display), one-line summary
+    ("sweety-sahrawat", "स्वीटी सहरावत: एक हाथ में सख्ती, दूसरे में संवेदना", "31 दिसंबर 2026",
+     "सप्ताह के व्यक्ति: बचपन की भगदड़ से भीड़ का डर, 2013 में पिता का जाना, नौकरी छोड़कर यूपीएससी, और अब मुजफ्फरपुर की नई एसएसपी। दिल्ली पुलिस के एक हेड कांस्टेबल की बेटी की कहानी।"),
     ("anokhi-2026-12-27-2027-kis-or", "2027: दुनिया किस ओर मुड़ेगी? AI की रफ़्तार, करामात और डर", "27 दिसंबर 2026",
      "अनोखी दुनिया, नए साल का विशेष लेख: AI ने विकास की रफ़्तार के रिकॉर्ड तोड़ दिए हैं। 0 और 1 से चलने वाला प्रोग्राम हमारी दुनिया कैसे चलाता है, वैज्ञानिक किस बात से डरते हैं, 2027 में किन तीन बातों पर नज़र रखें, और घर में क्या तैयारी रखें।"),
     ("ai-se-dar-lagne-laga", "अब तो मुझे भी AI से डर लगने लगा है: चिप बनाने गए थे, शादी रचा बैठे!", "23 दिसंबर 2026",
@@ -49,7 +51,7 @@ ARTICLES = [  # slug, title, date (display), one-line summary
      "न मूर्ति, न मंदिर, न पंडित: सूरज, नदी और व्रती के संयम का महापर्व। इसका इतिहास, आज की तस्वीर और बाकी पूजाओं से इसका फ़र्क।"),
 ]
 
-PRATIBHA = {"mahanama-devi", "dr-s-siddharth", "vaibhav-suryavanshi", "dr-gopal-ji-trivedi"}  # slugs shown on /pratibha/
+PRATIBHA = {"sweety-sahrawat", "mahanama-devi", "dr-s-siddharth", "vaibhav-suryavanshi", "dr-gopal-ji-trivedi"}  # slugs shown on /pratibha/
 ANOKHI = {"anokhi-2026-12-27-2027-kis-or", "anokhi-2026-12-20-thand-kyon", "anokhi-2026-11-22-voyager", "anokhi-2026-11-29-dolphin", "anokhi-2026-12-06-jivit-computer"}  # weekly "Anokhi Duniya" articles (one per week, slugs like anokhi-2026-11-22-<topic>), shown on /anokhi/
 
 EXTRA_CSS = """
